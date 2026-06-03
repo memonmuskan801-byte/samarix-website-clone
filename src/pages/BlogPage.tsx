@@ -8,6 +8,19 @@ import {
   type Page,
 } from '../shared/site';
 
+function BlogTitle({ title }: { title: string }) {
+  if (title === 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?') {
+    return (
+      <>
+        Google Ads vs Meta Ads:<br />
+        Which Delivers Better ROI in 2026?
+      </>
+    );
+  }
+
+  return title;
+}
+
 export default function BlogPage({ onNavigate }: { onNavigate: (page: Page) => void }) {
   return (
     <main className="blog-hero-page min-h-screen overflow-x-hidden bg-[#0b0b0b] text-white">
@@ -47,7 +60,9 @@ export default function BlogPage({ onNavigate }: { onNavigate: (page: Page) => v
                     2026
                   </span>
                 </div>
-                <h2 className="blog-card-title">{post.title}</h2>
+                <h2 className="blog-card-title">
+                  <BlogTitle title={post.title} />
+                </h2>
                 <p className="blog-card-excerpt">{post.excerpt}</p>
                 <div className="blog-card-divider" />
                 <div className="blog-author-row">

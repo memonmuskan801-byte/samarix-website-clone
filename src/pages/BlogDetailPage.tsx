@@ -15,6 +15,19 @@ function getActivePost() {
   return blogDetails.find((post) => post.id === id) ?? blogDetails[0];
 }
 
+function BlogTitle({ title }: { title: string }) {
+  if (title === 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?') {
+    return (
+      <>
+        Google Ads vs Meta Ads:<br />
+        Which Delivers Better ROI in 2026?
+      </>
+    );
+  }
+
+  return title;
+}
+
 export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page) => void }) {
   const post = getActivePost();
   const postIndex = blogDetails.findIndex((item) => item.id === post.id);
@@ -34,7 +47,9 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
                   {post.category}
                 </div>
               </div>
-              <h1 className="blog-detail-title">{post.title}</h1>
+              <h1 className="blog-detail-title">
+                <BlogTitle title={post.title} />
+              </h1>
               <div className="blog-detail-meta">
                 <div className="blog-detail-author-avatar">
                   <img src="/Samarix%20Studio%20(2).jpg" alt="Samarix Studio" />
