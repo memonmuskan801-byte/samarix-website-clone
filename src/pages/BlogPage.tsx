@@ -12,8 +12,8 @@ function BlogTitle({ title }: { title: string }) {
   if (title === 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?') {
     return (
       <>
-        Google Ads vs Meta Ads:<br />
-        Which Delivers Better ROI in 2026?
+        <span className="google-ads-title-line">Google Ads vs Meta Ads:</span>
+        <span className="google-ads-title-line">Which Delivers Better ROI in 2026?</span>
       </>
     );
   }
