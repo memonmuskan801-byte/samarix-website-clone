@@ -23102,22 +23102,30 @@ footer .footer-legal-link:hover {
 }
 
 .projects-page .projects-log-eyebrow::before,
+.projects-page .projects-log-eyebrow::after,
 .projects-page .projects-log-eyebrow > span::before,
-.projects-page .projects-log-eyebrow > span::after {
+.projects-page .projects-log-eyebrow > i {
   content: none !important;
   display: none !important;
 }
 
-.projects-page .projects-log-eyebrow::after {
+.projects-page .projects-log-eyebrow > span {
+  position: relative !important;
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.projects-page .projects-log-eyebrow > span::after {
   content: "" !important;
   display: block !important;
-  width: clamp(82px, 9vw, 132px) !important;
+  width: clamp(76px, 7vw, 112px) !important;
   height: 2px !important;
-  margin: 0 auto !important;
+  margin: 10px auto 0 !important;
   border: 0 !important;
   border-radius: 999px !important;
-  background: linear-gradient(90deg, #ff7a1f, rgba(255, 122, 31, 0)) !important;
-  box-shadow: 0 0 10px rgba(255, 122, 31, 0.18) !important;
+  background: #ff7a1f !important;
+  box-shadow: 0 0 8px rgba(255, 122, 31, 0.16) !important;
 }
 
 /* Final hard lock: Value Proposition underline */
