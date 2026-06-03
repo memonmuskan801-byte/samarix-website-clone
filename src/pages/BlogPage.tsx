@@ -8,37 +8,6 @@ import {
   type Page,
 } from '../shared/site';
 
-function BlogTitle({ title }: { title: string }) {
-  if (title === 'AI + SEO: The Future of Online Visibility') {
-    return (
-      <>
-        <span className="blog-title-line">AI + SEO:</span>
-        <span className="blog-title-line">The Future of Online Visibility</span>
-      </>
-    );
-  }
-
-  if (title === 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?') {
-    return (
-      <>
-        <span className="blog-title-line">Google Ads vs Meta Ads:</span>
-        <span className="blog-title-line">Which Delivers Better ROI in 2026?</span>
-      </>
-    );
-  }
-
-  if (title === 'Top Web Development Trends in 2026 Every Business Should Know') {
-    return (
-      <>
-        <span className="blog-title-line">Top Web Development Trends in 2026</span>
-        <span className="blog-title-line">Every Business Should Know</span>
-      </>
-    );
-  }
-
-  return title;
-}
-
 export default function BlogPage({ onNavigate }: { onNavigate: (page: Page) => void }) {
   return (
     <main className="blog-hero-page min-h-screen overflow-x-hidden bg-[#0b0b0b] text-white">
@@ -78,9 +47,7 @@ export default function BlogPage({ onNavigate }: { onNavigate: (page: Page) => v
                     2026
                   </span>
                 </div>
-                <h2 className="blog-card-title">
-                  <BlogTitle title={post.title} />
-                </h2>
+                <h2 className="blog-card-title">{post.title}</h2>
                 <p className="blog-card-excerpt">{post.excerpt}</p>
                 <div className="blog-card-divider" />
                 <div className="blog-author-row">

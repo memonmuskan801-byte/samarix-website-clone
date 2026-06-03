@@ -855,22 +855,22 @@ body {
 }
 
 .blog-hero-page .blog-index-section .blog-card-title {
-  display: block !important;
+  display: -webkit-box !important;
   min-height: 72px !important;
   margin-bottom: 16px !important;
-  overflow: visible !important;
+  overflow: hidden !important;
   color: #ffffff !important;
   font-family: Montserrat, Inter, ui-sans-serif, system-ui, sans-serif !important;
   font-size: clamp(21px, 1.65vw, 29px) !important;
   font-weight: 900 !important;
   letter-spacing: -0.05em !important;
   line-height: 1.08 !important;
-  text-wrap: normal !important;
-  -webkit-line-clamp: unset !important;
-  -webkit-box-orient: unset !important;
+  text-overflow: ellipsis !important;
+  text-wrap: auto !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 2 !important;
 }
 
-.blog-hero-page .blog-index-section .blog-card-title .blog-title-line,
 .blog-detail-page .blog-detail-title-two-line .blog-title-line {
   display: block !important;
   white-space: nowrap !important;
