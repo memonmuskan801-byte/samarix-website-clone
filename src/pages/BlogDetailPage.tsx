@@ -16,11 +16,29 @@ function getActivePost() {
 }
 
 function BlogTitle({ title }: { title: string }) {
+  if (title === 'AI + SEO: The Future of Online Visibility') {
+    return (
+      <>
+        <span className="blog-title-line">AI + SEO:</span>
+        <span className="blog-title-line">The Future of Online Visibility</span>
+      </>
+    );
+  }
+
   if (title === 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?') {
     return (
       <>
-        <span className="google-ads-title-line">Google Ads vs Meta Ads:</span>
-        <span className="google-ads-title-line">Which Delivers Better ROI in 2026?</span>
+        <span className="blog-title-line">Google Ads vs Meta Ads:</span>
+        <span className="blog-title-line">Which Delivers Better ROI in 2026?</span>
+      </>
+    );
+  }
+
+  if (title === 'Top Web Development Trends in 2026 Every Business Should Know') {
+    return (
+      <>
+        <span className="blog-title-line">Top Web Development Trends in 2026</span>
+        <span className="blog-title-line">Every Business Should Know</span>
       </>
     );
   }
@@ -32,69 +50,86 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
   const post = getActivePost();
   const postIndex = blogDetails.findIndex((item) => item.id === post.id);
   const nextPost = blogDetails[(postIndex + 1) % blogDetails.length];
-  const googleAdsRuntimeCss =
-    post.id === 8
+  const blogDetailRuntimeCss =
+    post.id >= 7 && post.id <= 9
       ? `
-        .blog-detail-page.blog-detail-post-8 .blog-detail-hero-content {
-          width: 100% !important;
-          max-width: 1180px !important;
+        .blog-detail-page.blog-detail-featured-post .blog-detail-hero {
+          min-height: 560px !important;
+          padding-top: 118px !important;
+          padding-bottom: 74px !important;
         }
 
-        .blog-detail-page.blog-detail-post-8 .blog-detail-hero-layout {
+        .blog-detail-page.blog-detail-featured-post .blog-detail-hero-content {
+          width: 100% !important;
+          max-width: 1080px !important;
+        }
+
+        .blog-detail-page.blog-detail-featured-post .blog-detail-hero-layout {
           display: grid !important;
-          grid-template-columns: minmax(0, 760px) 330px !important;
-          gap: 42px !important;
+          grid-template-columns: minmax(0, 620px) 340px !important;
+          gap: clamp(54px, 6vw, 84px) !important;
           align-items: center !important;
           justify-content: start !important;
         }
 
-        .blog-detail-page.blog-detail-post-8 .blog-detail-hero-copy {
+        .blog-detail-page.blog-detail-featured-post .blog-detail-hero-copy {
           width: 100% !important;
-          max-width: 760px !important;
+          max-width: 620px !important;
           min-width: 0 !important;
           padding-left: 0 !important;
           text-align: left !important;
         }
 
-        .blog-detail-page.blog-detail-post-8 .blog-detail-title.blog-detail-title-two-line {
+        .blog-detail-page.blog-detail-featured-post .blog-detail-title.blog-detail-title-two-line {
           width: 100% !important;
-          max-width: 760px !important;
+          max-width: 620px !important;
           margin-bottom: 26px !important;
-          font-size: clamp(27px, 2.45vw, 34px) !important;
+          font-size: clamp(27px, 2.35vw, 33px) !important;
           font-weight: 820 !important;
-          letter-spacing: -0.048em !important;
-          line-height: 1.1 !important;
+          letter-spacing: -0.044em !important;
+          line-height: 1.12 !important;
           text-wrap: nowrap !important;
           overflow-wrap: normal !important;
           word-break: normal !important;
           hyphens: none !important;
         }
 
-        .blog-detail-page.blog-detail-post-8 .blog-detail-title-two-line .google-ads-title-line {
+        .blog-detail-page.blog-detail-featured-post .blog-detail-title-two-line .blog-title-line {
           display: block !important;
           width: max-content !important;
           max-width: 100% !important;
           white-space: nowrap !important;
         }
 
-        .blog-detail-page.blog-detail-post-8 .blog-detail-hero-visual {
-          width: 330px !important;
-          max-width: 330px !important;
+        .blog-detail-page.blog-detail-featured-post .blog-detail-meta {
+          width: max-content !important;
+          max-width: 100% !important;
+        }
+
+        .blog-detail-page.blog-detail-featured-post .blog-detail-hero-visual {
+          width: 340px !important;
+          max-width: 340px !important;
           justify-self: end !important;
         }
 
+        .blog-detail-page.blog-detail-post-9 .blog-detail-title.blog-detail-title-two-line {
+          max-width: 590px !important;
+          font-size: clamp(26px, 2.2vw, 31px) !important;
+          letter-spacing: -0.04em !important;
+        }
+
         @media (max-width: 1050px) {
-          .blog-detail-page.blog-detail-post-8 .blog-detail-hero-layout {
+          .blog-detail-page.blog-detail-featured-post .blog-detail-hero-layout {
             grid-template-columns: minmax(0, 1fr) !important;
             gap: 34px !important;
           }
 
-          .blog-detail-page.blog-detail-post-8 .blog-detail-hero-copy {
+          .blog-detail-page.blog-detail-featured-post .blog-detail-hero-copy {
             max-width: 760px !important;
             padding-left: 0 !important;
           }
 
-          .blog-detail-page.blog-detail-post-8 .blog-detail-hero-visual {
+          .blog-detail-page.blog-detail-featured-post .blog-detail-hero-visual {
             width: min(100%, 420px) !important;
             max-width: 420px !important;
             justify-self: start !important;
@@ -104,9 +139,9 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
       : '';
 
   return (
-    <main className={`blog-detail-page ${post.id === 8 ? 'blog-detail-post-8' : ''} min-h-screen overflow-x-hidden bg-[#0b0b0b] text-white`}>
+    <main className={`blog-detail-page ${post.id >= 7 && post.id <= 9 ? 'blog-detail-featured-post' : ''} blog-detail-post-${post.id} min-h-screen overflow-x-hidden bg-[#0b0b0b] text-white`}>
       <Header onNavigate={onNavigate} blog />
-      {googleAdsRuntimeCss && <style>{googleAdsRuntimeCss}</style>}
+      {blogDetailRuntimeCss && <style>{blogDetailRuntimeCss}</style>}
       <section className="blog-detail-hero relative overflow-hidden px-6 pb-16 pt-32 lg:px-8 lg:pb-24 lg:pt-40">
         <BackgroundVideo overlay={0.84} />
         <div className="blog-detail-hero-content relative z-10 mx-auto max-w-7xl">
@@ -118,7 +153,7 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
                   {post.category}
                 </div>
               </div>
-              <h1 className={`blog-detail-title ${post.id === 8 ? 'blog-detail-title-two-line' : ''}`}>
+              <h1 className={`blog-detail-title ${post.id >= 7 && post.id <= 9 ? 'blog-detail-title-two-line' : ''}`}>
                 <BlogTitle title={post.title} />
               </h1>
               <div className="blog-detail-meta">

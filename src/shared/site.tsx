@@ -408,7 +408,7 @@ const blogPosts = [
   },
   {
     log: 'LOG-8',
-    title: 'Google Ads vs Meta Ads: Which Delivers Better R...',
+    title: 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?',
     category: 'Paid Growth',
     image: assetImages[11],
     excerpt: 'A practical comparison of intent-led search campaigns and social demand generation.',
@@ -416,7 +416,7 @@ const blogPosts = [
   },
   {
     log: 'LOG-9',
-    title: 'Top Web Development Trends in 2026 Every...',
+    title: 'Top Web Development Trends in 2026 Every Business Should Know',
     category: 'Engineering',
     image: assetImages[9],
     excerpt: 'The interface, performance, and architecture trends shaping modern web experiences.',

@@ -9,11 +9,29 @@ import {
 } from '../shared/site';
 
 function BlogTitle({ title }: { title: string }) {
+  if (title === 'AI + SEO: The Future of Online Visibility') {
+    return (
+      <>
+        <span className="blog-title-line">AI + SEO:</span>
+        <span className="blog-title-line">The Future of Online Visibility</span>
+      </>
+    );
+  }
+
   if (title === 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?') {
     return (
       <>
-        <span className="google-ads-title-line">Google Ads vs Meta Ads:</span>
-        <span className="google-ads-title-line">Which Delivers Better ROI in 2026?</span>
+        <span className="blog-title-line">Google Ads vs Meta Ads:</span>
+        <span className="blog-title-line">Which Delivers Better ROI in 2026?</span>
+      </>
+    );
+  }
+
+  if (title === 'Top Web Development Trends in 2026 Every Business Should Know') {
+    return (
+      <>
+        <span className="blog-title-line">Top Web Development Trends in 2026</span>
+        <span className="blog-title-line">Every Business Should Know</span>
       </>
     );
   }
