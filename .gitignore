@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vscode/
+before-image-css-restore-*/
+restore-backup-*/
+about-diagram-confirm*.png
+.env
+.env.*
+*.log
+.DS_Store

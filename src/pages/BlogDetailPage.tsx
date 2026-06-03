@@ -1,0 +1,147 @@
+import {
+  ArrowIcon,
+  BackgroundVideo,
+  BookmarkMetaIcon,
+  ClockMetaIcon,
+  ContactFooter,
+  Header,
+  ShareNodeIcon,
+  blogDetails,
+  type Page,
+} from '../shared/site';
+
+function getActivePost() {
+  const id = Number(window.location.pathname.match(/\/blog\/(\d+)/)?.[1]);
+  return blogDetails.find((post) => post.id === id) ?? blogDetails[0];
+}
+
+export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page) => void }) {
+  const post = getActivePost();
+  const postIndex = blogDetails.findIndex((item) => item.id === post.id);
+  const nextPost = blogDetails[(postIndex + 1) % blogDetails.length];
+
+  return (
+    <main className="blog-detail-page min-h-screen overflow-x-hidden bg-[#0b0b0b] text-white">
+      <Header onNavigate={onNavigate} blog />
+      <section className="blog-detail-hero relative overflow-hidden px-6 pb-16 pt-32 lg:px-8 lg:pb-24 lg:pt-40">
+        <BackgroundVideo overlay={0.84} />
+        <div className="blog-detail-hero-content relative z-10 mx-auto max-w-7xl">
+          <div className="blog-detail-hero-layout">
+            <div className="blog-detail-hero-copy">
+              <div className="blog-detail-kicker">
+                <div className="blog-detail-kicker-text">
+                  <span>{post.idLabel}</span>
+                  {post.category}
+                </div>
+              </div>
+              <h1 className="blog-detail-title">{post.title}</h1>
+              <div className="blog-detail-meta">
+                <div className="blog-detail-author-avatar">
+                  <img src="/Samarix%20Studio%20(2).jpg" alt="Samarix Studio" />
+                </div>
+                <div>
+                  <div className="blog-detail-author-name">Samarix Studio</div>
+                  <div className="blog-detail-author-role">Digital Strategy Team</div>
+                </div>
+                <div className="blog-detail-meta-facts">
+                  <span className="blog-detail-meta-fact">
+                    <ClockMetaIcon />
+                    {post.readTime}
+                  </span>
+                  <span className="blog-detail-meta-fact">
+                    <BookmarkMetaIcon />
+                    {post.date}
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div className="blog-detail-hero-visual">
+              <div className="blog-detail-hero-visual-inner">
+                <img src={post.image} alt={post.title} />
+                <span>{post.idLabel}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="blog-detail-content-section px-6 py-16 lg:px-8 lg:py-24">
+        <div className="blog-detail-content-grid mx-auto max-w-7xl">
+          <aside className="blog-detail-sidebar">
+            <div className="blog-detail-sidebar-inner">
+              <div className="blog-detail-sidebar-heading">Dispatch Metadata</div>
+              <div className="blog-detail-side-card">
+                <div className="blog-detail-side-label">Category</div>
+                <div className="blog-detail-side-value">{post.category}</div>
+              </div>
+              <div className="blog-detail-side-card">
+                <div className="blog-detail-side-label">Read Time</div>
+                <div className="blog-detail-side-value">{post.readTime}</div>
+              </div>
+              <button
+                className="blog-detail-share-btn"
+                onClick={() => navigator.share?.({ title: post.title, url: window.location.href })}
+              >
+                <ShareNodeIcon />
+                Download Log
+              </button>
+            </div>
+          </aside>
+
+          <article className="blog-detail-article">
+            <p className="blog-detail-section-intro">{post.description}</p>
+            <div className="blog-detail-sections">
+              {post.sections.map((section) => (
+                <section key={section.title} className="blog-detail-section">
+                  <h2 className="blog-detail-section-title">
+                    <span>/</span> {section.title}
+                  </h2>
+                  <div className="blog-detail-section-body">
+                    {section.body.split('\n\n').map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                  </div>
+                </section>
+              ))}
+            </div>
+            {(post.id === 7 || post.id === 8 || post.id === 9) && (
+              <div className="blog-strategic-conclusion">
+                <div className="blog-strategic-label">Strategic Conclusion</div>
+                <blockquote>
+                  {post.id === 8
+                    ? '"The strongest ROI comes from matching the channel to intent, timing, and offer clarity."'
+                    : '"Innovation is the only path forward."'}
+                </blockquote>
+              </div>
+            )}
+          </article>
+        </div>
+      </section>
+
+      <section
+        className="blog-next-dispatch group cursor-pointer border-t border-white/5 px-6 lg:px-8"
+        onClick={() => {
+          window.history.pushState(null, '', `/blog/${nextPost.id}`);
+          onNavigate('blogDetail');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+      >
+        <div className="mx-auto flex max-w-7xl flex-col items-center text-center">
+          <span className="blog-next-eyebrow">Next Intelligent Dispatch</span>
+          <div className="blog-next-title-wrap">
+            <ArrowIcon />
+            <h2 className="blog-next-title transition-all duration-700">{nextPost.title}</h2>
+            <ArrowIcon />
+          </div>
+          <div className="blog-next-proceed">
+            <span />
+            <strong>Proceed To Log</strong>
+            <ArrowIcon />
+          </div>
+        </div>
+      </section>
+
+      <ContactFooter showMaps={false} onNavigate={onNavigate} />
+    </main>
+  );
+}
