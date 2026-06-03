@@ -815,6 +815,26 @@ body {
   }
 }
 
+/* TRUE FINAL: Blog hero kicker Open Sans with stronger outline */
+.blog-hero-page .blog-hero-kicker {
+  width: max-content !important;
+  max-width: 100% !important;
+  color: #ff7424 !important;
+  -webkit-text-fill-color: #ff7424 !important;
+  font-family: "Open Sans", Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(17px, 1.35vw, 23px) !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.22em !important;
+  line-height: 1.1 !important;
+  text-transform: uppercase !important;
+  -webkit-text-stroke: 0.55px rgba(255, 170, 92, 0.92) !important;
+  paint-order: stroke fill !important;
+  text-shadow:
+    0 0 2px rgba(255, 116, 36, 0.72),
+    0 0 18px rgba(255, 116, 36, 0.38),
+    0 12px 30px rgba(0, 0, 0, 0.56) !important;
+}
+
 /* TRUE FINAL: blog listing cards professional 3-card layout */
 .blog-hero-page .blog-index-section > div {
   width: 100% !important;
