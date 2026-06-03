@@ -37,33 +37,33 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
       ? `
         .blog-detail-page.blog-detail-post-8 .blog-detail-hero-content {
           width: 100% !important;
-          max-width: 1120px !important;
+          max-width: 1180px !important;
         }
 
         .blog-detail-page.blog-detail-post-8 .blog-detail-hero-layout {
           display: grid !important;
-          grid-template-columns: minmax(0, 690px) 360px !important;
-          gap: 50px !important;
+          grid-template-columns: minmax(0, 760px) 330px !important;
+          gap: 42px !important;
           align-items: center !important;
-          justify-content: center !important;
+          justify-content: start !important;
         }
 
         .blog-detail-page.blog-detail-post-8 .blog-detail-hero-copy {
           width: 100% !important;
-          max-width: 690px !important;
+          max-width: 760px !important;
           min-width: 0 !important;
-          padding-left: clamp(18px, 3.2vw, 56px) !important;
+          padding-left: 0 !important;
           text-align: left !important;
         }
 
         .blog-detail-page.blog-detail-post-8 .blog-detail-title.blog-detail-title-two-line {
           width: 100% !important;
-          max-width: 690px !important;
+          max-width: 760px !important;
           margin-bottom: 26px !important;
-          font-size: clamp(29px, 2.65vw, 36px) !important;
+          font-size: clamp(27px, 2.45vw, 34px) !important;
           font-weight: 820 !important;
-          letter-spacing: -0.052em !important;
-          line-height: 1.08 !important;
+          letter-spacing: -0.048em !important;
+          line-height: 1.1 !important;
           text-wrap: nowrap !important;
           overflow-wrap: normal !important;
           word-break: normal !important;
@@ -78,8 +78,8 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
         }
 
         .blog-detail-page.blog-detail-post-8 .blog-detail-hero-visual {
-          width: 360px !important;
-          max-width: 360px !important;
+          width: 330px !important;
+          max-width: 330px !important;
           justify-self: end !important;
         }
 

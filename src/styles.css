@@ -920,6 +920,77 @@ body {
   }
 }
 
+/* Final hard lock: professional 3-card blog grid */
+.blog-hero-page .blog-index-section > div {
+  max-width: 1280px !important;
+  grid-template-columns: repeat(3, minmax(300px, 1fr)) !important;
+  gap: clamp(18px, 2vw, 28px) !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card {
+  min-height: 520px !important;
+  border-radius: 18px !important;
+  border-color: rgba(255, 122, 31, 0.28) !important;
+  box-shadow:
+    0 20px 54px rgba(0, 0, 0, 0.48),
+    0 0 20px rgba(243, 112, 34, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card-image {
+  height: 188px !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card-body {
+  min-height: 332px !important;
+  padding: clamp(22px, 1.8vw, 30px) !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card-meta {
+  margin-bottom: 18px !important;
+  font-size: 10px !important;
+  letter-spacing: 0.12em !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card-title {
+  min-height: 92px !important;
+  margin-bottom: 16px !important;
+  font-size: clamp(23px, 1.85vw, 32px) !important;
+  letter-spacing: -0.052em !important;
+  line-height: 1.08 !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card-title .google-ads-title-line {
+  display: block !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card-excerpt {
+  max-width: 100% !important;
+  font-size: clamp(14px, 1vw, 16px) !important;
+  line-height: 1.58 !important;
+}
+
+.blog-hero-page .blog-index-section .blog-card-divider {
+  margin-bottom: 18px !important;
+}
+
+.blog-hero-page .blog-index-section .blog-author-name {
+  font-size: 11px !important;
+  letter-spacing: 0.12em !important;
+}
+
+@media (max-width: 1100px) {
+  .blog-hero-page .blog-index-section > div {
+    grid-template-columns: repeat(2, minmax(280px, 1fr)) !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .blog-hero-page .blog-index-section > div {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 /* Final About stats lock: no heavy glow, crisp outlined numbers */
 .about-page .brand-glass .about-stat-number {
   color: #ff7424 !important;
