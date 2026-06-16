@@ -3,6 +3,7 @@ import {
   CalendarIcon,
   ContactFooter,
   Header,
+  ProjectImage,
   StudioArrowIcon,
   blogPosts,
   type Page,
@@ -36,7 +37,7 @@ export default function BlogPage({ onNavigate }: { onNavigate: (page: Page) => v
               }}
             >
               <div className="blog-card-image">
-                <img src={post.image} alt={post.title} />
+                <ProjectImage src={post.image} alt={post.title} fallbackIndex={index} className="blog-card-thumb" />
                 <span className="blog-card-log">{String(index + 1).padStart(2, '0')}</span>
               </div>
               <div className="blog-card-body">

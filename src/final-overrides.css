@@ -1,0 +1,4619 @@
+/* Final cascade overrides loaded after styles.css. */
+
+html body main.about-page > section:nth-of-type(2) > div.about-value-reference-lock-v2 {
+  width: min(100%, 960px) !important;
+  max-width: 960px !important;
+  align-items: flex-start !important;
+  gap: 34px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-grid {
+  display: grid !important;
+  width: 100% !important;
+  max-width: 890px !important;
+  grid-template-columns: 320px 270px 270px !important;
+  grid-template-rows: 250px 132px !important;
+  gap: 10px !important;
+  justify-content: start !important;
+  align-items: stretch !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card,
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 {
+  display: flex !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 20px !important;
+  border-radius: 10px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 / 3 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 {
+  grid-column: 2 / 3 !important;
+  grid-row: 1 / 2 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 {
+  grid-column: 3 / 4 !important;
+  grid-row: 1 / 2 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 / 3 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-value-content {
+  width: 270px !important;
+  max-width: 270px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-content,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-value-content {
+  width: 190px !important;
+  max-width: 190px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content {
+  width: 310px !important;
+  max-width: 310px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-number,
+html body main.about-page > section:nth-of-type(2) .about-value-number > span {
+  margin-bottom: 13px !important;
+  font-size: 7px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card h4 {
+  max-width: 100% !important;
+  margin-bottom: 10px !important;
+  overflow-wrap: anywhere !important;
+  font-size: 14px !important;
+  line-height: 1.08 !important;
+  white-space: normal !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 h4,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 h4 {
+  font-size: 16px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card p {
+  max-width: 100% !important;
+  overflow-wrap: anywhere !important;
+  font-size: 5.8px !important;
+  line-height: 1.38 !important;
+  white-space: normal !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 p,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 p {
+  font-size: 8.4px !important;
+  line-height: 1.48 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar {
+  display: block !important;
+  visibility: visible !important;
+  right: 17px !important;
+  bottom: 17px !important;
+  width: 178px !important;
+  height: 178px !important;
+  opacity: 0.72 !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-quality-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-visual {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-live-visual {
+  display: block !important;
+  visibility: visible !important;
+  top: 50% !important;
+  right: -4px !important;
+  bottom: auto !important;
+  width: 170px !important;
+  height: 76px !important;
+  opacity: 0.82 !important;
+  transform: translateY(-50%) !important;
+  z-index: 80 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-manual-quality-diagram {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  pointer-events: none !important;
+  z-index: 18 !important;
+  opacity: 0.86 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-manual-quality-diagram {
+  right: -8px !important;
+  top: auto !important;
+  bottom: 31px !important;
+  width: 112px !important;
+  height: 42px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 7px !important;
+  background:
+    radial-gradient(circle at 70% 48%, rgba(255, 255, 255, 0.26), transparent 29%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.17) 66%, rgba(255, 255, 255, 0.035)),
+    rgba(255, 255, 255, 0.02) !important;
+  clip-path: none !important;
+  box-shadow:
+    0 0 18px rgba(255, 255, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  filter: none !important;
+  transform: perspective(260px) rotateY(-18deg) skewX(-7deg) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-manual-quality-diagram::before {
+  position: absolute !important;
+  inset: auto !important;
+  right: 52px !important;
+  top: 2px !important;
+  content: "" !important;
+  width: 48px !important;
+  height: 39px !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-radius: 11px 11px 16px 16px !important;
+  background:
+    radial-gradient(circle at 48% 40%, rgba(255, 255, 255, 0.28), transparent 54%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0.05)) !important;
+  clip-path: none !important;
+  filter: drop-shadow(0 0 9px rgba(255, 255, 255, 0.16)) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-manual-quality-diagram span {
+  position: absolute !important;
+  left: auto !important;
+  right: 30px !important;
+  top: 16px !important;
+  z-index: 2 !important;
+  width: 22px !important;
+  height: 11px !important;
+  border-bottom: 3px solid rgba(255, 255, 255, 0.84) !important;
+  border-left: 3px solid rgba(255, 255, 255, 0.84) !important;
+  border-radius: 2px !important;
+  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.2)) !important;
+  transform: rotate(-45deg) skewX(7deg) !important;
+}
+
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) > div.about-value-reference-lock-v2 {
+    width: 100% !important;
+    max-width: 340px !important;
+    align-items: center !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-grid {
+    max-width: 316px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 {
+    grid-column: auto !important;
+    min-height: 210px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-content {
+    width: 190px !important;
+    max-width: 190px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-number,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-number > span {
+    margin-bottom: 13px !important;
+    font-size: 7px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 h4 {
+    margin-bottom: 10px !important;
+    font-size: 16px !important;
+    line-height: 1.08 !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 p {
+    font-size: 8.4px !important;
+    line-height: 1.48 !important;
+    font-weight: 700 !important;
+    color: rgba(255, 255, 255, 0.72) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram {
+    right: -8px !important;
+    bottom: 31px !important;
+    width: 112px !important;
+    height: 42px !important;
+  }
+}
+
+/* Absolute card 02 final: flat rounded panel with a real shield, never a diamond. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: -6px !important;
+  bottom: 35px !important;
+  width: 166px !important;
+  height: 64px !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 9px !important;
+  clip-path: none !important;
+  background:
+    radial-gradient(circle at 70% 50%, rgba(255, 255, 255, 0.24), transparent 30%),
+    linear-gradient(95deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.16) 68%, rgba(255, 255, 255, 0.035)),
+    rgba(255, 255, 255, 0.018) !important;
+  box-shadow:
+    0 0 18px rgba(255, 255, 255, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  opacity: 0.94 !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before {
+  content: "" !important;
+  position: absolute !important;
+  right: 25px !important;
+  top: 7px !important;
+  width: 62px !important;
+  height: 50px !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-radius: 10px 10px 18px 18px !important;
+  clip-path: none !important;
+  background:
+    radial-gradient(circle at 48% 38%, rgba(255, 255, 255, 0.28), transparent 55%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.07)) !important;
+  transform: none !important;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.18)) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  right: 42px !important;
+  top: 27px !important;
+  width: 29px !important;
+  height: 15px !important;
+  border-bottom: 4px solid rgba(255, 255, 255, 0.86) !important;
+  border-left: 4px solid rgba(255, 255, 255, 0.86) !important;
+  border-radius: 2px !important;
+  transform: rotate(-45deg) !important;
+  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.2)) !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    right: -8px !important;
+    bottom: 31px !important;
+    width: 148px !important;
+    height: 58px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+  html body .about-value-card-2 .about-manual-quality-diagram::before {
+    right: 22px !important;
+    top: 6px !important;
+    width: 55px !important;
+    height: 45px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+  html body .about-value-card-2 .about-manual-quality-diagram span {
+    right: 37px !important;
+    top: 24px !important;
+    width: 25px !important;
+    height: 13px !important;
+  }
+}
+
+/* REAL LAST CARD 02 SHAPE LOCK: no diamond polygon in the browser. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: -2px !important;
+  bottom: 38px !important;
+  width: 142px !important;
+  height: 56px !important;
+  clip-path: none !important;
+  transform: none !important;
+  opacity: 0.92 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before {
+  right: 22px !important;
+  top: 7px !important;
+  width: 54px !important;
+  height: 42px !important;
+  border-radius: 10px 10px 16px 16px !important;
+  clip-path: none !important;
+  transform: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  right: 36px !important;
+  top: 24px !important;
+  width: 25px !important;
+  height: 13px !important;
+  border-bottom-width: 4px !important;
+  border-left-width: 4px !important;
+  transform: rotate(-45deg) !important;
+}
+
+/* ABSOLUTE FILE-END CARD 02 FIX: rounded shield, not a diamond. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: -2px !important;
+  bottom: 38px !important;
+  width: 142px !important;
+  height: 56px !important;
+  border-radius: 9px !important;
+  clip-path: none !important;
+  transform: none !important;
+  opacity: 0.92 !important;
+  overflow: visible !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before {
+  right: 22px !important;
+  top: 7px !important;
+  width: 54px !important;
+  height: 42px !important;
+  border-radius: 10px 10px 16px 16px !important;
+  clip-path: none !important;
+  transform: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  right: 36px !important;
+  top: 24px !important;
+  width: 25px !important;
+  height: 13px !important;
+  border-bottom-width: 4px !important;
+  border-left-width: 4px !important;
+  transform: rotate(-45deg) !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    right: -3px !important;
+    bottom: 33px !important;
+    width: 128px !important;
+    height: 52px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+  html body .about-value-card-2 .about-manual-quality-diagram::before {
+    right: 20px !important;
+    top: 7px !important;
+    width: 49px !important;
+    height: 38px !important;
+    clip-path: none !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+  html body .about-value-card-2 .about-manual-quality-diagram span {
+    right: 32px !important;
+    top: 22px !important;
+    width: 23px !important;
+    height: 12px !important;
+  }
+}
+
+/* Co-Pilot diagram: match the reference with two visible nodes and a soft oval link. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 {
+  overflow: hidden !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content {
+  width: 300px !important;
+  max-width: 300px !important;
+  z-index: 50 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual {
+  display: block !important;
+  visibility: visible !important;
+  top: 50% !important;
+  right: 24px !important;
+  bottom: auto !important;
+  width: 280px !important;
+  height: 82px !important;
+  opacity: 0.98 !important;
+  overflow: visible !important;
+  transform: translateY(-50%) !important;
+  z-index: 22 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual::before {
+  content: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual rect,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual circle {
+  opacity: 1 !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content {
+    width: min(70%, 300px) !important;
+    max-width: min(70%, 300px) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual {
+    right: 8px !important;
+    width: 218px !important;
+    height: 64px !important;
+  }
+}
+
+/* Built to Scale diagram: keep the 03 card visual clear, centered, and not hidden. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 {
+  overflow: hidden !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-value-content {
+  width: 166px !important;
+  max-width: 166px !important;
+  z-index: 50 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  right: 0 !important;
+  bottom: 4px !important;
+  width: 142px !important;
+  height: 142px !important;
+  opacity: 0.98 !important;
+  pointer-events: none !important;
+  z-index: 24 !important;
+  animation: about-scale-reference-float 5.2s ease-in-out infinite !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-ring-spin {
+  transform-box: fill-box !important;
+  transform-origin: center !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-ring-static {
+  animation: none !important;
+  opacity: 1 !important;
+  transform-box: fill-box !important;
+  transform-origin: center !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-ring-static circle {
+  animation: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-spin-a {
+  animation: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-spin-b {
+  animation: about-scale-spin-b 10.5s linear infinite reverse !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-spin-c {
+  animation: about-scale-spin-c 12s linear infinite !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-core {
+  transform-box: fill-box !important;
+  transform-origin: center !important;
+  animation: about-scale-core-pulse-ref 2.25s ease-in-out infinite !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-warm {
+  animation: about-scale-warm-pulse 3.2s ease-in-out infinite !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-dot {
+  transform-box: fill-box !important;
+  transform-origin: center !important;
+  animation: none !important;
+  opacity: 1 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-dot-b {
+  animation-delay: 0s !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-dot-c {
+  animation-delay: 0s !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-dot-d {
+  animation-delay: 0s !important;
+}
+
+@keyframes about-scale-reference-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(-2px, -3px, 0) rotate(1deg);
+  }
+}
+
+@keyframes about-scale-spin-a {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes about-scale-spin-b {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes about-scale-spin-c {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes about-scale-core-pulse-ref {
+  0%,
+  100% {
+    opacity: 0.88;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes about-scale-warm-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes about-scale-dot-flicker {
+  0%,
+  100% {
+    opacity: 0.38;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.18);
+  }
+}
+
+/* About stats: remove orange glow, keep a crisp black outline only. */
+html body main.about-page .about-story-stats-row.brand-glass {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  outline: 1px solid rgba(0, 0, 0, 0.86) !important;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01)),
+    #101010 !important;
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number,
+html body main.about-page .about-story-stats-row.brand-glass > div[aria-label] > span:first-child,
+html body main.about-page section:nth-of-type(5) .brand-glass > div[aria-label] > span:first-child,
+html body main.about-page .brand-glass .about-stat-number {
+  color: #ff7424 !important;
+  -webkit-text-fill-color: #ff7424 !important;
+  -webkit-text-stroke: 1.05px rgba(0, 0, 0, 0.96) !important;
+  paint-order: stroke fill !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-digits,
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-suffix {
+  display: inline-block !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number {
+  align-items: baseline !important;
+  display: inline-flex !important;
+  font-family: Inter, Roboto, Arial, sans-serif !important;
+  font-weight: 800 !important;
+  gap: 0 !important;
+  letter-spacing: 0.035em !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-digits {
+  align-items: baseline !important;
+  display: inline-flex !important;
+  font: inherit !important;
+  letter-spacing: 0 !important;
+  line-height: inherit !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-digit,
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-suffix {
+  color: inherit !important;
+  display: inline-block !important;
+  font: inherit !important;
+  line-height: inherit !important;
+  text-shadow: none !important;
+  -webkit-text-fill-color: inherit !important;
+  -webkit-text-stroke: inherit !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-suffix {
+  margin-left: 0.02em !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-suffix {
+  font-size: 1em !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  margin-left: 0.14em !important;
+  transform: none !important;
+  -webkit-text-stroke: 1.05px rgba(0, 0, 0, 0.96) !important;
+}
+
+html body main.about-page .about-story-stats-row > div[aria-label]:nth-child(3) > .about-stat-number .about-stat-digits-spaced {
+  column-gap: 0.055em !important;
+}
+
+/* Browser-confirmed final lock: value cards match the wide reference spacing. */
+html body main.about-page > section:nth-of-type(2) > div.about-value-reference-lock-v2 {
+  width: min(100%, 1028px) !important;
+  max-width: 1028px !important;
+  gap: 34px !important;
+  align-items: flex-start !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-grid {
+  display: grid !important;
+  width: 100% !important;
+  max-width: 1028px !important;
+  grid-template-columns: 506px 247px 247px !important;
+  grid-template-rows: 230px 176px !important;
+  gap: 14px !important;
+  align-items: stretch !important;
+  justify-content: start !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card,
+html body .about-value-card {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 32px !important;
+  border-radius: 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  background:
+    radial-gradient(circle at 18% 10%, rgba(255, 255, 255, 0.055), transparent 34%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.054), rgba(255, 255, 255, 0.012)),
+    #101010 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-card-1 {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 / 3 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body .about-value-card-2 {
+  grid-column: 2 / 3 !important;
+  grid-row: 1 / 2 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-card-3 {
+  grid-column: 3 / 4 !important;
+  grid-row: 1 / 2 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-card-4 {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 / 3 !important;
+}
+
+html body .about-value-card-1 .about-value-content {
+  width: 390px !important;
+  max-width: 390px !important;
+}
+
+html body .about-value-card-2 .about-value-content,
+html body .about-value-card-3 .about-value-content {
+  width: 170px !important;
+  max-width: 170px !important;
+}
+
+html body .about-value-card-4 .about-value-content {
+  width: 330px !important;
+  max-width: 330px !important;
+}
+
+html body .about-value-card h4 {
+  margin-bottom: 14px !important;
+  font-size: 20px !important;
+  line-height: 1.12 !important;
+}
+
+html body .about-value-card-2 h4,
+html body .about-value-card-3 h4 {
+  font-size: 20px !important;
+}
+
+html body .about-value-card p {
+  font-size: 11px !important;
+  line-height: 1.55 !important;
+}
+
+html body .about-value-card-2 p,
+html body .about-value-card-3 p {
+  font-size: 10.5px !important;
+  line-height: 1.5 !important;
+}
+
+html body .about-value-card-1 .about-radar {
+  right: 30px !important;
+  bottom: 26px !important;
+  width: 292px !important;
+  height: 292px !important;
+}
+
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: -6px !important;
+  bottom: 42px !important;
+  width: 150px !important;
+  height: 56px !important;
+  opacity: 0.92 !important;
+}
+
+html body .about-value-card-3 .about-scale-reference-visual {
+  right: 0 !important;
+  bottom: 4px !important;
+  width: 142px !important;
+  height: 142px !important;
+}
+
+html body .about-value-card-4 .about-copilot-reference-visual {
+  right: 28px !important;
+  width: 292px !important;
+  height: 86px !important;
+}
+
+@media (max-width: 1120px) and (min-width: 981px) {
+  html body main.about-page > section:nth-of-type(2) > div.about-value-reference-lock-v2 {
+    width: min(100%, 956px) !important;
+    max-width: 956px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-grid {
+    max-width: 956px !important;
+    grid-template-columns: 421px 254px 254px !important;
+    grid-template-rows: 218px 164px !important;
+    gap: 14px !important;
+  }
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: 1fr 1fr !important;
+    grid-template-rows: auto !important;
+    max-width: 720px !important;
+  }
+
+  html body .about-value-card-1,
+  html body .about-value-card-4 {
+    grid-column: span 2 !important;
+    min-height: 250px !important;
+  }
+
+  html body .about-value-card-2,
+  html body .about-value-card-3 {
+    min-height: 230px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 100% !important;
+  }
+
+html body .about-value-card-1,
+html body .about-value-card-2,
+html body .about-value-card-3,
+html body .about-value-card-4 {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+
+/* TRUE LAST BROWSER LOCK: this must stay at the end of this file. */
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-reference-lock-v2 .about-value-grid,
+html body .about-value-grid {
+  grid-template-columns: 500px 250px 250px !important;
+  grid-template-rows: 236px 184px !important;
+  gap: 14px !important;
+  width: 100% !important;
+  max-width: 1028px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-reference-lock-v2 .about-value-card-1,
+html body .about-value-card-1 {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 / 3 !important;
+  min-height: 434px !important;
+  height: 434px !important;
+  padding: 30px 32px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-reference-lock-v2 .about-value-card-2,
+html body .about-value-reference-lock-v2 .about-value-card-3,
+html body .about-value-card-2,
+html body .about-value-card-3 {
+  grid-row: 1 / 2 !important;
+  min-height: 236px !important;
+  height: 236px !important;
+  padding: 28px 24px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body .about-value-card-2 {
+  grid-column: 2 / 3 !important;
+  min-height: 230px !important;
+  height: 230px !important;
+  padding: 28px 28px !important;
+  border-radius: 12px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-value-content,
+html body .about-value-card-2 .about-value-content {
+  width: 190px !important;
+  max-width: 190px !important;
+  z-index: 30 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 h4,
+html body .about-value-reference-lock-v2 .about-value-card-2 h4,
+html body .about-value-card-2 h4 {
+  width: 190px !important;
+  max-width: 190px !important;
+  white-space: nowrap !important;
+  font-size: 20px !important;
+  line-height: 1.15 !important;
+  margin-bottom: 22px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 p,
+html body .about-value-reference-lock-v2 .about-value-card-2 p,
+html body .about-value-card-2 p {
+  width: 172px !important;
+  max-width: 172px !important;
+  font-size: 12px !important;
+  line-height: 1.55 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-card-3 {
+  grid-column: 3 / 4 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-reference-lock-v2 .about-value-card-4,
+html body .about-value-card-4 {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 / 3 !important;
+  min-height: 184px !important;
+  height: 184px !important;
+  padding: 28px 26px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-value-content,
+html body .about-value-card-1 .about-value-content {
+  width: 392px !important;
+  max-width: 392px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+html body .about-value-reference-lock-v2 .about-value-card-1 h4,
+html body .about-value-card-1 h4 {
+  width: 420px !important;
+  max-width: 420px !important;
+  white-space: nowrap !important;
+  font-size: 20px !important;
+  line-height: 1.12 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+html body .about-value-reference-lock-v2 .about-value-card-1 p,
+html body .about-value-card-1 p {
+  width: 365px !important;
+  max-width: 365px !important;
+  font-size: 11px !important;
+  line-height: 1.55 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar,
+html body .about-value-card-1 .about-radar {
+  inset: 50% auto auto 50% !important;
+  width: 312px !important;
+  height: 312px !important;
+  opacity: 0.82 !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 8 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar svg,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar svg,
+html body .about-value-card-1 .about-radar svg {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-radar-center-target path:not(.about-radar-axis-pulse),
+html body .about-value-reference-lock-v2 .about-radar-center-target path:not(.about-radar-axis-pulse),
+html body .about-radar-center-target path:not(.about-radar-axis-pulse) {
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: 10px !important;
+  bottom: 32px !important;
+  width: 136px !important;
+  height: 58px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-card-3 .about-scale-reference-visual {
+  right: 8px !important;
+  bottom: 4px !important;
+  width: 140px !important;
+  height: 140px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  top: 50% !important;
+  right: 20px !important;
+  width: 300px !important;
+  height: 88px !important;
+  transform: translateY(-50%) !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: none !important;
+    max-width: 560px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-4,
+  html body .about-value-card-1,
+  html body .about-value-card-2,
+  html body .about-value-card-3,
+  html body .about-value-card-4 {
+    grid-column: 1 / -1 !important;
+    grid-row: auto !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-card-1 {
+    min-height: 416px !important;
+    height: 416px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar,
+  html body .about-value-card-1 .about-radar {
+    inset: 56% auto auto 50% !important;
+    width: 300px !important;
+    height: 300px !important;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-card-2,
+  html body .about-value-card-3 {
+    min-height: 226px !important;
+    height: 226px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-4,
+  html body .about-value-card-4 {
+    min-height: 190px !important;
+    height: 190px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid,
+  html body .about-value-grid {
+    max-width: 100% !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card,
+  html body .about-value-reference-lock-v2 .about-value-card,
+  html body .about-value-card {
+    padding: 28px 20px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+  html body .about-value-reference-lock-v2 .about-value-card-1 h4,
+  html body .about-value-card-1 h4 {
+    width: min(100%, 420px) !important;
+    max-width: min(100%, 420px) !important;
+    white-space: nowrap !important;
+    font-size: 19px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+  html body .about-value-reference-lock-v2 .about-value-card-1 p,
+  html body .about-value-card-1 p {
+    width: min(100%, 420px) !important;
+    max-width: min(100%, 420px) !important;
+    font-size: 9.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar,
+  html body .about-value-card-1 .about-radar {
+    inset: 58% auto auto 50% !important;
+    width: 292px !important;
+    height: 292px !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
+
+/* FINAL CARD 02 CENTER POSITION: keep old shield shape, move it to card middle. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  top: 50% !important;
+  right: -2px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 154px !important;
+  height: 66px !important;
+  opacity: 0.95 !important;
+  transform: translateY(-50%) perspective(360px) rotateY(-10deg) skew(-3deg) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  overflow: visible !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  content: none !important;
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-quality-shield-svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-quality-shield-svg,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-quality-shield-svg,
+html body .about-value-card-2 .about-quality-shield-svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+/* FINAL CARD 04 SHORT LINE: compact co-pilot diagram, no long stretched loop. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  position: absolute !important;
+  top: 50% !important;
+  right: 18px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 172px !important;
+  height: 62px !important;
+  opacity: 0.9 !important;
+  transform: translateY(-50%) !important;
+  overflow: visible !important;
+  z-index: 12 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-card-4 .about-copilot-visual svg {
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+/* FINAL CARD 04 SHORT LINE: compact Co-Pilot connector like the reference. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  top: 50% !important;
+  right: 18px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 190px !important;
+  height: 56px !important;
+  opacity: 0.82 !important;
+  transform: translateY(-50%) !important;
+  overflow: visible !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-card-4 .about-copilot-visual svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+/* CARD 02 TRUE FINAL: match the reference circular check badge. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body .about-value-reference-lock-v2 .about-value-card-2,
+html body .about-value-card-2 {
+  min-height: 230px !important;
+  height: 230px !important;
+  padding: 28px 28px !important;
+  border-radius: 12px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-value-content,
+html body .about-value-card-2 .about-value-content {
+  width: 190px !important;
+  max-width: 190px !important;
+  z-index: 30 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 h4,
+html body .about-value-reference-lock-v2 .about-value-card-2 h4,
+html body .about-value-card-2 h4 {
+  width: 190px !important;
+  max-width: 190px !important;
+  white-space: nowrap !important;
+  font-size: 20px !important;
+  line-height: 1.15 !important;
+  margin-bottom: 22px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 p,
+html body .about-value-reference-lock-v2 .about-value-card-2 p,
+html body .about-value-card-2 p {
+  width: 172px !important;
+  max-width: 172px !important;
+  font-size: 12px !important;
+  line-height: 1.55 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  position: absolute !important;
+  inset: auto 14px 22px auto !important;
+  width: 92px !important;
+  height: 62px !important;
+  opacity: 0.96 !important;
+  transform: none !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  content: none !important;
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-quality-shield-svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-quality-shield-svg,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-quality-shield-svg,
+html body .about-value-card-2 .about-quality-shield-svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.13)) !important;
+}
+
+@media (max-width: 560px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-card-2 {
+    min-height: 230px !important;
+    height: 230px !important;
+    padding: 28px 28px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    inset: auto 14px 22px auto !important;
+    width: 92px !important;
+    height: 62px !important;
+  }
+}
+
+/* TRUE FINAL CARD 02/03/04 LOCK: larger boxes, card 02 diagram centered and bigger. */
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-reference-lock-v2 .about-value-grid,
+html body .about-value-grid {
+  grid-template-columns: 520px 280px 280px !important;
+  grid-template-rows: 252px 204px !important;
+  max-width: 1110px !important;
+  gap: 15px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-reference-lock-v2 .about-value-card-1,
+html body .about-value-card-1 {
+  min-height: 471px !important;
+  height: 471px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-reference-lock-v2 .about-value-card-2,
+html body .about-value-reference-lock-v2 .about-value-card-3,
+html body .about-value-card-2,
+html body .about-value-card-3 {
+  min-height: 252px !important;
+  height: 252px !important;
+  padding: 30px 28px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-reference-lock-v2 .about-value-card-4,
+html body .about-value-card-4 {
+  min-height: 204px !important;
+  height: 204px !important;
+  padding: 30px 28px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-value-content,
+html body .about-value-card-2 .about-value-content {
+  width: 168px !important;
+  max-width: 168px !important;
+  z-index: 30 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 h4,
+html body .about-value-reference-lock-v2 .about-value-card-2 h4,
+html body .about-value-card-2 h4 {
+  font-size: 20px !important;
+  line-height: 1.14 !important;
+  margin-bottom: 16px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 p,
+html body .about-value-reference-lock-v2 .about-value-card-2 p,
+html body .about-value-card-2 p {
+  width: 160px !important;
+  max-width: 160px !important;
+  font-size: 10.5px !important;
+  line-height: 1.55 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  inset: 58% 0 auto auto !important;
+  width: 178px !important;
+  height: 110px !important;
+  opacity: 0.98 !important;
+  transform: translateY(-50%) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  overflow: visible !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  content: none !important;
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-quality-shield-svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-quality-shield-svg,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-quality-shield-svg,
+html body .about-value-card-2 .about-quality-shield-svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+  filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.14)) !important;
+}
+
+html body .about-quality-shield-svg .about-quality-panel {
+  fill: url(#aboutQualityPanelGradient) !important;
+  stroke: rgba(255, 255, 255, 0.16) !important;
+}
+
+html body .about-quality-shield-svg .about-quality-shield {
+  fill: rgba(255, 255, 255, 0.18) !important;
+  stroke: rgba(255, 255, 255, 0.28) !important;
+}
+
+html body .about-quality-shield-svg .about-quality-check {
+  stroke: rgba(255, 255, 255, 0.88) !important;
+  stroke-width: 5.8 !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 560px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-card-2,
+  html body .about-value-card-3 {
+    min-height: 252px !important;
+    height: 252px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    inset: 58% 6px auto auto !important;
+    width: 180px !important;
+    height: 112px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-card-2 {
+    min-height: 264px !important;
+    height: 264px !important;
+    padding: 30px 22px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    inset: 60% -6px auto auto !important;
+    width: 170px !important;
+    height: 108px !important;
+  }
+}
+
+/* BROWSER VISIBLE FINAL LOCK: card 01 radar centered/bigger, no diamond feel, balanced cards. */
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-reference-lock-v2 .about-value-grid {
+  grid-template-columns: 500px 250px 250px !important;
+  grid-template-rows: 236px 184px !important;
+  gap: 14px !important;
+  max-width: 1028px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-reference-lock-v2 .about-value-card-1 {
+  min-height: 434px !important;
+  height: 434px !important;
+  padding: 30px 32px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-reference-lock-v2 .about-value-card-2,
+html body .about-value-reference-lock-v2 .about-value-card-3 {
+  min-height: 236px !important;
+  height: 236px !important;
+  padding: 28px 24px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-reference-lock-v2 .about-value-card-4 {
+  min-height: 184px !important;
+  height: 184px !important;
+  padding: 28px 26px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+html body .about-value-reference-lock-v2 .about-value-card-1 h4 {
+  width: 420px !important;
+  max-width: 420px !important;
+  white-space: nowrap !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+html body .about-value-reference-lock-v2 .about-value-card-1 p {
+  width: 365px !important;
+  max-width: 365px !important;
+  font-size: 11px !important;
+  line-height: 1.55 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar {
+  inset: 50% auto auto 50% !important;
+  width: 312px !important;
+  height: 312px !important;
+  opacity: 0.82 !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 8 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar svg,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar svg {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-radar-center-target path:not(.about-radar-axis-pulse),
+html body .about-value-reference-lock-v2 .about-radar-center-target path:not(.about-radar-axis-pulse) {
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram {
+  right: 10px !important;
+  bottom: 32px !important;
+  width: 136px !important;
+  height: 58px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-reference-visual {
+  right: 8px !important;
+  bottom: 4px !important;
+  width: 140px !important;
+  height: 140px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual {
+  top: 50% !important;
+  right: 20px !important;
+  width: 300px !important;
+  height: 88px !important;
+  transform: translateY(-50%) !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: none !important;
+    max-width: 560px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-4 {
+    grid-column: 1 / -1 !important;
+    grid-row: auto !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-1 {
+    min-height: 416px !important;
+    height: 416px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar {
+    inset: 56% auto auto 50% !important;
+    width: 300px !important;
+    height: 300px !important;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3 {
+    min-height: 226px !important;
+    height: 226px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-4 {
+    min-height: 190px !important;
+    height: 190px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid {
+    max-width: 100% !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card,
+  html body .about-value-reference-lock-v2 .about-value-card {
+    padding: 28px 20px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+  html body .about-value-reference-lock-v2 .about-value-card-1 h4 {
+    width: min(100%, 420px) !important;
+    max-width: min(100%, 420px) !important;
+    white-space: nowrap !important;
+    font-size: 19px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+  html body .about-value-reference-lock-v2 .about-value-card-1 p {
+    width: min(100%, 420px) !important;
+    max-width: min(100%, 420px) !important;
+    font-size: 9.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar {
+    inset: 58% auto auto 50% !important;
+    width: 292px !important;
+    height: 292px !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
+
+/* Mobile navbar: solid black list, no circular glass panel. */
+@media (max-width: 1023px) {
+  html body .navbar-glass .mobile-menu-toggle {
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  html body .navbar-glass .mobile-menu-toggle::before,
+  html body .navbar-glass .mobile-menu-toggle::after {
+    content: none !important;
+  }
+
+  html body .navbar-glass .mobile-nav-panel {
+    overflow: hidden !important;
+    border-radius: 10px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    background: #050505 !important;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.72) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  html body .navbar-glass .mobile-nav-panel > div {
+    background: #050505 !important;
+    padding: 16px !important;
+  }
+
+  html body .navbar-glass .mobile-nav-panel a:not(.lets-talk-btn) {
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: rgba(255, 255, 255, 0.86) !important;
+  }
+
+  html body .navbar-glass .mobile-nav-panel a:not(.lets-talk-btn):hover {
+    background: #111111 !important;
+    color: #f37022 !important;
+  }
+}
+
+/* Final Co-Pilot card diagram: exact two-node oval reference. */
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual {
+  display: block !important;
+  visibility: visible !important;
+  top: 50% !important;
+  right: 18px !important;
+  bottom: auto !important;
+  width: 292px !important;
+  height: 86px !important;
+  opacity: 1 !important;
+  overflow: visible !important;
+  pointer-events: none !important;
+  transform: translateY(-50%) !important;
+  z-index: 24 !important;
+}
+
+html body .about-value-card-4 .about-copilot-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+html body .about-value-card-4 .about-copilot-reference-diagram {
+  opacity: 0.96 !important;
+}
+
+html body .about-value-card-4 .about-copilot-reference-visual rect,
+html body .about-value-card-4 .about-copilot-reference-visual circle,
+html body .about-value-card-4 .about-copilot-reference-visual path {
+  vector-effect: non-scaling-stroke !important;
+}
+
+@media (max-width: 760px) {
+  html body .about-value-card-4 .about-copilot-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual {
+    right: -22px !important;
+    width: 244px !important;
+    height: 72px !important;
+  }
+}
+
+/* Built to Scale diagram: match the cleaner two-orbit reference. */
+html body .about-value-card-3 .about-scale-reference-ring-static,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-ring-static {
+  display: none !important;
+}
+
+html body .about-value-card-3 .about-scale-reference-spin-b,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-spin-b {
+  animation: none !important;
+  transform: rotate(0deg) !important;
+}
+
+html body .about-value-card-3 .about-scale-reference-spin-b ellipse,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-spin-b ellipse {
+  transform: rotate(0deg) !important;
+  stroke: rgba(255, 255, 255, 0.12) !important;
+}
+
+html body .about-value-card-3 .about-scale-reference-spin-c,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-spin-c {
+  animation: none !important;
+  transform: rotate(0deg) !important;
+}
+
+html body .about-value-card-3 .about-scale-reference-core circle[fill="none"],
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-core circle[fill="none"] {
+  display: none !important;
+}
+
+html body .about-value-card-3 .about-scale-reference-visual line,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual line {
+  display: none !important;
+}
+
+/* Built to Scale hard lock: only two clean orbit strokes render. */
+html body .about-value-card-3 .about-scale-reference-visual .about-scale-reference-ring-spin,
+html body .about-value-card-3 .about-scale-reference-visual .about-scale-reference-ring-static,
+html body .about-value-card-3 .about-scale-reference-visual .about-scale-reference-warm,
+html body .about-value-card-3 .about-scale-reference-visual .about-scale-reference-core,
+html body .about-value-card-3 .about-scale-reference-visual .about-scale-reference-dot,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual .about-scale-reference-ring-spin,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual .about-scale-reference-ring-static,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual .about-scale-reference-warm,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual .about-scale-reference-core,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual .about-scale-reference-dot {
+  display: none !important;
+}
+
+html body .about-value-card-3 .about-scale-clean-diagram,
+html body .about-value-card-3 .about-scale-clean-orbits,
+html body .about-value-card-3 .about-scale-clean-boundary,
+html body .about-value-card-3 .about-scale-clean-core,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-clean-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-clean-orbits,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-clean-boundary,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-clean-core {
+  display: block !important;
+  opacity: 1 !important;
+  transform-box: fill-box !important;
+  transform-origin: center !important;
+  animation: none !important;
+}
+
+html body .about-value-card-3 .about-scale-clean-orbit,
+html body .about-value-card-3 .about-scale-clean-boundary,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-clean-orbit,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-clean-boundary {
+  display: block !important;
+  opacity: 1 !important;
+  vector-effect: non-scaling-stroke !important;
+  animation: none !important;
+}
+
+html body .about-value-card-3 .about-scale-clean-dot,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-clean-dot {
+  display: block !important;
+  stroke: rgba(8, 8, 8, 0.78) !important;
+  stroke-width: 1.25 !important;
+  animation: none !important;
+}
+
+/* Card 03 diagram lock: keep the clean orbit reference fully visible. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-card-3 .about-scale-reference-visual {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  right: -4px !important;
+  bottom: 12px !important;
+  width: 132px !important;
+  height: 132px !important;
+  opacity: 0.98 !important;
+  overflow: visible !important;
+  pointer-events: none !important;
+  transform: none !important;
+  animation: none !important;
+  z-index: 24 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual svg,
+html body .about-value-card-3 .about-scale-reference-visual svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+  html body .about-value-card-3 .about-scale-reference-visual {
+    right: 2px !important;
+    bottom: 12px !important;
+    width: 124px !important;
+    height: 124px !important;
+  }
+}
+
+/* Browser-visible card 03 lock: keep the scale diagram large and inside the card. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(3) .about-scale-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(3) .about-scale-visual,
+html body .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-card-3 .about-scale-visual {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  right: 6px !important;
+  bottom: 4px !important;
+  width: 146px !important;
+  height: 146px !important;
+  max-width: none !important;
+  max-height: none !important;
+  opacity: 0.98 !important;
+  overflow: visible !important;
+  pointer-events: none !important;
+  transform: none !important;
+  transform-origin: center !important;
+  animation: none !important;
+  z-index: 24 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(3) .about-scale-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(3) .about-scale-visual svg,
+html body .about-value-card-3 .about-scale-reference-visual svg,
+html body .about-value-card-3 .about-scale-visual svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(3) .about-scale-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(3) .about-scale-visual,
+  html body .about-value-card-3 .about-scale-reference-visual,
+  html body .about-value-card-3 .about-scale-visual {
+    right: 8px !important;
+    bottom: 6px !important;
+    width: 132px !important;
+    height: 132px !important;
+  }
+}
+
+/* Browser-visible card 02 lock: slightly larger quality shield diagram. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  right: -8px !important;
+  bottom: 34px !important;
+  width: 168px !important;
+  height: 64px !important;
+  opacity: 0.94 !important;
+  pointer-events: none !important;
+  z-index: 24 !important;
+  transform: perspective(300px) rotateY(-17deg) skewX(-7deg) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before {
+  right: 24px !important;
+  top: 5px !important;
+  width: 66px !important;
+  height: 53px !important;
+  border-radius: 13px 13px 19px 19px !important;
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.2)) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  right: 41px !important;
+  top: 25px !important;
+  width: 30px !important;
+  height: 15px !important;
+  border-bottom-width: 4px !important;
+  border-left-width: 4px !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    right: -10px !important;
+    bottom: 30px !important;
+    width: 150px !important;
+    height: 58px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+  html body .about-value-card-2 .about-manual-quality-diagram::before {
+    right: 21px !important;
+    top: 5px !important;
+    width: 58px !important;
+    height: 47px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+  html body .about-value-card-2 .about-manual-quality-diagram span {
+    right: 36px !important;
+    top: 22px !important;
+    width: 27px !important;
+    height: 14px !important;
+  }
+}
+
+/* Card 02 shape correction: not a diamond, a wide quality shield panel. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: -10px !important;
+  bottom: 33px !important;
+  width: 172px !important;
+  height: 66px !important;
+  border-radius: 8px !important;
+  clip-path: none !important;
+  background:
+    radial-gradient(circle at 69% 48%, rgba(255, 255, 255, 0.26), transparent 28%),
+    linear-gradient(95deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.18) 68%, rgba(255, 255, 255, 0.045)),
+    rgba(255, 255, 255, 0.018) !important;
+  box-shadow:
+    0 0 20px rgba(255, 255, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  transform: rotate(-2deg) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before {
+  right: 27px !important;
+  top: 8px !important;
+  width: 60px !important;
+  height: 48px !important;
+  border-radius: 9px 9px 15px 15px !important;
+  clip-path: none !important;
+  background:
+    radial-gradient(circle at 46% 38%, rgba(255, 255, 255, 0.3), transparent 55%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0.07)) !important;
+  transform: none !important;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.16)) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  right: 43px !important;
+  top: 28px !important;
+  width: 28px !important;
+  height: 14px !important;
+  border-bottom-width: 4px !important;
+  border-left-width: 4px !important;
+  transform: rotate(-45deg) !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    right: -11px !important;
+    bottom: 30px !important;
+    width: 150px !important;
+    height: 58px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+  html body .about-value-card-2 .about-manual-quality-diagram::before {
+    right: 24px !important;
+    top: 7px !important;
+    width: 52px !important;
+    height: 42px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+  html body .about-value-card-2 .about-manual-quality-diagram span {
+    right: 38px !important;
+    top: 25px !important;
+    width: 25px !important;
+    height: 13px !important;
+  }
+}
+
+/* TRUE FILE-END CARD 02 FIX: SVG quality panel, no CSS diamond pseudo-shape. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: -4px !important;
+  bottom: 35px !important;
+  width: 150px !important;
+  height: 64px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  clip-path: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  opacity: 0.95 !important;
+  transform: none !important;
+  filter: none !important;
+  overflow: visible !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before {
+  content: none !important;
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-quality-shield-svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-quality-shield-svg,
+html body .about-value-card-2 .about-quality-shield-svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+  filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.12)) !important;
+}
+
+html body .about-quality-shield-svg .about-quality-panel {
+  fill: url("#aboutQualityPanelGradient");
+  stroke: rgba(255, 255, 255, 0.12);
+  stroke-width: 1;
+}
+
+html body .about-quality-shield-svg .about-quality-shield {
+  fill: rgba(255, 255, 255, 0.18);
+  stroke: rgba(255, 255, 255, 0.22);
+  stroke-width: 1.2;
+}
+
+html body .about-quality-shield-svg .about-quality-check {
+  stroke: rgba(255, 255, 255, 0.86);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    right: -3px !important;
+    bottom: 31px !important;
+    width: 132px !important;
+    height: 58px !important;
+  }
+}
+
+/* TRUE FILE-END CARD 01 FIX: two-line title and centered radar. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-value-content,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-value-content,
+html body .about-value-card-1 .about-value-content {
+  width: 388px !important;
+  max-width: 388px !important;
+  z-index: 50 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) h4,
+html body .about-value-card-1 h4 {
+  width: 300px !important;
+  max-width: 300px !important;
+  white-space: normal !important;
+  font-size: 20px !important;
+  line-height: 1.12 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-card-1-title-line,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-card-1-title-line,
+html body .about-value-card-1 .about-card-1-title-line {
+  display: block !important;
+  white-space: nowrap !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) p,
+html body .about-value-card-1 p {
+  width: 390px !important;
+  max-width: 390px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+html body .about-value-card-1 .about-radar {
+  top: 112px !important;
+  right: 72px !important;
+  bottom: auto !important;
+  width: 238px !important;
+  height: 238px !important;
+  opacity: 0.72 !important;
+  transform: none !important;
+  z-index: 10 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar svg,
+html body .about-value-card-1 .about-radar svg {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) h4,
+  html body .about-value-card-1 h4 {
+    width: 220px !important;
+    max-width: 220px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) p,
+  html body .about-value-card-1 p {
+    width: min(100%, 300px) !important;
+    max-width: min(100%, 300px) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-card-1 .about-radar {
+    top: 104px !important;
+    right: 8px !important;
+    width: 210px !important;
+    height: 210px !important;
+  }
+}
+
+/* REAL LAST CARD 01 LOCK: title is two lines, radar is centered in the card. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) h4,
+html body .about-value-card-1 h4 {
+  width: 300px !important;
+  max-width: 300px !important;
+  white-space: normal !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-card-1-title-line,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-card-1-title-line,
+html body .about-value-card-1 .about-card-1-title-line {
+  display: block !important;
+  white-space: nowrap !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) p,
+html body .about-value-card-1 p {
+  width: 390px !important;
+  max-width: 390px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+html body .about-value-card-1 .about-radar {
+  left: 50% !important;
+  top: 60% !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 246px !important;
+  height: 246px !important;
+  opacity: 0.74 !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 10 !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-card-1 .about-radar {
+    left: 58% !important;
+    top: 62% !important;
+    width: 210px !important;
+    height: 210px !important;
+  }
+}
+
+/* ABSOLUTE LAST VALUE-CARDS LOCK: card 01 one-line title, balanced boxes, centered diagrams. */
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-grid {
+  grid-template-columns: 506px 247px 247px !important;
+  grid-template-rows: 230px 176px !important;
+  gap: 14px !important;
+  width: 100% !important;
+  max-width: 1028px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card,
+html body .about-value-card {
+  padding: 32px !important;
+  border-radius: 14px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-card-1 {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 / 3 !important;
+  min-height: 420px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-card-2,
+html body .about-value-card-3 {
+  grid-row: 1 / 2 !important;
+  min-height: 230px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body .about-value-card-2 {
+  grid-column: 2 / 3 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-card-3 {
+  grid-column: 3 / 4 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-card-4 {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 / 3 !important;
+  min-height: 176px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-value-content,
+html body .about-value-card-1 .about-value-content {
+  width: 392px !important;
+  max-width: 392px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+html body .about-value-card-1 h4 {
+  width: 410px !important;
+  max-width: 410px !important;
+  white-space: nowrap !important;
+  font-size: 20px !important;
+  line-height: 1.12 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+html body .about-value-card-1 p {
+  width: 360px !important;
+  max-width: 360px !important;
+  font-size: 11px !important;
+  line-height: 1.55 !important;
+  white-space: normal !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+html body .about-value-card-1 .about-radar {
+  left: 50% !important;
+  top: 64% !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 252px !important;
+  height: 252px !important;
+  opacity: 0.74 !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-content,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-value-content,
+html body .about-value-card-2 .about-value-content,
+html body .about-value-card-3 .about-value-content {
+  width: 170px !important;
+  max-width: 170px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content,
+html body .about-value-card-4 .about-value-content {
+  width: 330px !important;
+  max-width: 330px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  right: -4px !important;
+  bottom: 35px !important;
+  width: 150px !important;
+  height: 64px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-card-3 .about-scale-reference-visual {
+  right: 6px !important;
+  bottom: 4px !important;
+  width: 146px !important;
+  height: 146px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  top: 50% !important;
+  right: 18px !important;
+  bottom: auto !important;
+  width: 292px !important;
+  height: 86px !important;
+  transform: translateY(-50%) !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: 1fr 1fr !important;
+    grid-template-rows: auto !important;
+    max-width: 720px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-card-1,
+  html body .about-value-card-4 {
+    grid-column: span 2 !important;
+  }
+}
+
+@media (max-width: 640px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 100% !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-card-1,
+  html body .about-value-card-2,
+  html body .about-value-card-3,
+  html body .about-value-card-4 {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    min-height: 230px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+  html body .about-value-card-1 h4 {
+    width: min(100%, 310px) !important;
+    max-width: min(100%, 310px) !important;
+    white-space: normal !important;
+  }
+}
+
+/* TRUE END LOCK: browser-visible value-card fix, placed after every old override. */
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-reference-lock-v2 .about-value-grid,
+html body .about-value-grid {
+  grid-template-columns: 520px 280px 280px !important;
+  grid-template-rows: 252px 204px !important;
+  gap: 14px !important;
+  width: 100% !important;
+  max-width: 1110px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-reference-lock-v2 .about-value-card-1,
+html body .about-value-card-1 {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 / 3 !important;
+  min-height: 471px !important;
+  height: 471px !important;
+  padding: 30px 32px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-reference-lock-v2 .about-value-card-2,
+html body .about-value-reference-lock-v2 .about-value-card-3,
+html body .about-value-card-2,
+html body .about-value-card-3 {
+  grid-row: 1 / 2 !important;
+  min-height: 252px !important;
+  height: 252px !important;
+  padding: 30px 28px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body .about-value-card-2 {
+  grid-column: 2 / 3 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-card-3 {
+  grid-column: 3 / 4 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-reference-lock-v2 .about-value-card-4,
+html body .about-value-card-4 {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 / 3 !important;
+  min-height: 204px !important;
+  height: 204px !important;
+  padding: 30px 28px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-value-content,
+html body .about-value-card-1 .about-value-content {
+  width: 392px !important;
+  max-width: 392px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+html body .about-value-reference-lock-v2 .about-value-card-1 h4,
+html body .about-value-card-1 h4 {
+  width: 420px !important;
+  max-width: 420px !important;
+  white-space: nowrap !important;
+  font-size: 20px !important;
+  line-height: 1.12 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+html body .about-value-reference-lock-v2 .about-value-card-1 p,
+html body .about-value-card-1 p {
+  width: 365px !important;
+  max-width: 365px !important;
+  font-size: 11px !important;
+  line-height: 1.55 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar,
+html body .about-value-card-1 .about-radar {
+  inset: 50% auto auto 50% !important;
+  width: 312px !important;
+  height: 312px !important;
+  opacity: 0.82 !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 8 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-radar-center-target path:not(.about-radar-axis-pulse),
+html body .about-value-reference-lock-v2 .about-radar-center-target path:not(.about-radar-axis-pulse),
+html body .about-radar-center-target path:not(.about-radar-axis-pulse) {
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  inset: 58% -2px auto auto !important;
+  width: 154px !important;
+  height: 66px !important;
+  opacity: 0.95 !important;
+  transform: translateY(-50%) perspective(360px) rotateY(-10deg) skew(-3deg) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  overflow: visible !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-card-3 .about-scale-reference-visual {
+  right: 8px !important;
+  bottom: 4px !important;
+  width: 140px !important;
+  height: 140px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  top: 50% !important;
+  right: 20px !important;
+  width: 300px !important;
+  height: 88px !important;
+  transform: translateY(-50%) !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: none !important;
+    max-width: 560px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-4,
+  html body .about-value-card-1,
+  html body .about-value-card-2,
+  html body .about-value-card-3,
+  html body .about-value-card-4 {
+    grid-column: 1 / -1 !important;
+    grid-row: auto !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-card-1 {
+    min-height: 416px !important;
+    height: 416px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar,
+  html body .about-value-card-1 .about-radar {
+    inset: 56% auto auto 50% !important;
+    width: 300px !important;
+    height: 300px !important;
+    transform: translate(-50%, -50%) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-card-2,
+  html body .about-value-card-3 {
+    min-height: 252px !important;
+    height: 252px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-card-2 {
+    min-height: 230px !important;
+    height: 230px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+  html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+  html body .about-value-card-2 .about-manual-quality-diagram {
+    inset: 58% -2px auto auto !important;
+    width: 154px !important;
+    height: 66px !important;
+    transform: translateY(-50%) perspective(360px) rotateY(-10deg) skew(-3deg) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-4,
+  html body .about-value-card-4 {
+    min-height: 204px !important;
+    height: 204px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card,
+  html body .about-value-reference-lock-v2 .about-value-card,
+  html body .about-value-card {
+    padding: 28px 20px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 h4,
+  html body .about-value-reference-lock-v2 .about-value-card-1 h4,
+  html body .about-value-card-1 h4 {
+    width: min(100%, 420px) !important;
+    max-width: min(100%, 420px) !important;
+    white-space: nowrap !important;
+    font-size: 19px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 p,
+  html body .about-value-reference-lock-v2 .about-value-card-1 p,
+  html body .about-value-card-1 p {
+    width: min(100%, 420px) !important;
+    max-width: min(100%, 420px) !important;
+    font-size: 9.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(1) .about-radar,
+  html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar,
+  html body .about-value-card-1 .about-radar {
+    inset: 58% auto auto 50% !important;
+    width: 292px !important;
+    height: 292px !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
+
+/* FINAL FINAL CARD 02 CENTER POSITION: keep old shield shape, move it to card middle. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  top: 50% !important;
+  right: -2px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 154px !important;
+  height: 66px !important;
+  opacity: 0.95 !important;
+  transform: translateY(-50%) perspective(360px) rotateY(-10deg) skew(-3deg) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  overflow: visible !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram::before,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram::before,
+html body .about-value-card-2 .about-manual-quality-diagram::before,
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram span,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram span,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram span,
+html body .about-value-card-2 .about-manual-quality-diagram span {
+  content: none !important;
+  display: none !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-quality-shield-svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-quality-shield-svg,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-quality-shield-svg,
+html body .about-value-card-2 .about-quality-shield-svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+/* FINAL FINAL CARD 04 SHORT LINE: compact co-pilot diagram, no long stretched loop. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  position: absolute !important;
+  top: 50% !important;
+  right: 18px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 180px !important;
+  height: 62px !important;
+  opacity: 0.9 !important;
+  transform: translateY(-50%) !important;
+  overflow: visible !important;
+  z-index: 12 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-card-4 .about-copilot-visual svg {
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+/* FINAL FINAL CARD 04 LEFT SHIFT: prevent right clipping, keep loop short. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  right: 52px !important;
+  width: 172px !important;
+  height: 62px !important;
+}
+
+/* FINAL CARD 04 READABILITY LOCK: bigger copy, compact diagram closer to text. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-value-content,
+html body .about-value-card-4 .about-value-content {
+  width: 500px !important;
+  max-width: 500px !important;
+  z-index: 30 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 h4,
+html body .about-value-reference-lock-v2 .about-value-card-4 h4,
+html body .about-value-card-4 h4 {
+  font-size: 22px !important;
+  line-height: 1.14 !important;
+  margin-bottom: 18px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 p,
+html body .about-value-reference-lock-v2 .about-value-card-4 p,
+html body .about-value-card-4 p {
+  width: 500px !important;
+  max-width: 500px !important;
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  color: rgba(255,255,255,0.76) !important;
+  font-weight: 700 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  right: 128px !important;
+  width: 172px !important;
+  height: 62px !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-value-content,
+  html body .about-value-card-4 .about-value-content,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 p,
+  html body .about-value-reference-lock-v2 .about-value-card-4 p,
+  html body .about-value-card-4 p {
+    width: min(100%, 360px) !important;
+    max-width: min(100%, 360px) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+  html body .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-card-4 .about-copilot-visual {
+    right: 36px !important;
+  }
+}
+
+/* FINAL CARD 04 BIG CONNECTED LOOP: readable text plus visible connected diagram. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-value-content,
+html body .about-value-card-4 .about-value-content {
+  width: 360px !important;
+  max-width: 360px !important;
+  z-index: 30 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 p,
+html body .about-value-reference-lock-v2 .about-value-card-4 p,
+html body .about-value-card-4 p {
+  width: 350px !important;
+  max-width: 350px !important;
+  font-size: 13.5px !important;
+  line-height: 1.55 !important;
+  color: rgba(255,255,255,0.78) !important;
+  font-weight: 750 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  top: 50% !important;
+  right: 42px !important;
+  bottom: auto !important;
+  left: auto !important;
+  width: 260px !important;
+  height: 86px !important;
+  opacity: 0.98 !important;
+  transform: translateY(-50%) !important;
+  overflow: visible !important;
+  z-index: 20 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-card-4 .about-copilot-visual svg {
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+  html body .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-card-4 .about-copilot-visual {
+    right: 26px !important;
+    width: 230px !important;
+    height: 76px !important;
+  }
+}
+
+/* FINAL CARD 04 BROWSER SIZE FIX: do not shrink the connected loop on common browser widths. */
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  width: 260px !important;
+  height: 86px !important;
+  right: 30px !important;
+  opacity: 1 !important;
+}
+
+@media (max-width: 980px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-value-content,
+  html body .about-value-card-4 .about-value-content,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 p,
+  html body .about-value-reference-lock-v2 .about-value-card-4 p,
+  html body .about-value-card-4 p {
+    width: min(100%, 315px) !important;
+    max-width: min(100%, 315px) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+  html body .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-card-4 .about-copilot-visual {
+    width: 260px !important;
+    height: 86px !important;
+    right: 20px !important;
+  }
+}
+
+/* FINAL VALUE CARDS GRID ALIGNMENT: one authoritative browser layout. */
+html body main.about-page > section:nth-of-type(2) .about-value-reference-lock-v2,
+html body .about-value-reference-lock-v2 {
+  max-width: 1110px !important;
+  width: 100% !important;
+  align-items: flex-start !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-reference-lock-v2 .about-value-grid,
+html body .about-value-grid {
+  display: grid !important;
+  grid-template-columns: 520px 280px 280px !important;
+  grid-template-rows: 252px 204px !important;
+  gap: 14px !important;
+  width: 100% !important;
+  max-width: 1110px !important;
+  align-items: stretch !important;
+  justify-content: start !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-reference-lock-v2 .about-value-card-1,
+html body .about-value-card-1 {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 / 3 !important;
+  min-height: 518px !important;
+  height: 518px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body .about-value-reference-lock-v2 .about-value-card-2,
+html body .about-value-card-2 {
+  grid-column: 2 / 3 !important;
+  grid-row: 1 / 2 !important;
+  min-height: 252px !important;
+  height: 252px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-reference-lock-v2 .about-value-card-3,
+html body .about-value-card-3 {
+  grid-column: 3 / 4 !important;
+  grid-row: 1 / 2 !important;
+  min-height: 252px !important;
+  height: 252px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-reference-lock-v2 .about-value-card-4,
+html body .about-value-card-4 {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 / 3 !important;
+  min-height: 204px !important;
+  height: 204px !important;
+}
+
+@media (max-width: 1130px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid,
+  html body .about-value-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+    max-width: 760px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-4,
+  html body .about-value-card-1,
+  html body .about-value-card-4 {
+    grid-column: 1 / -1 !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-card-2 {
+    grid-column: 1 / 2 !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-card-3 {
+    grid-column: 2 / 3 !important;
+  }
+}
+
+/* CODEx VERIFIED VALUE BENTO LOCK: final browser-visible layout for cards 01-04. */
+html body main.about-page > section:nth-of-type(2) .about-value-reference-lock-v2,
+html body .about-value-reference-lock-v2 {
+  width: min(100%, 1110px) !important;
+  max-width: 1110px !important;
+  align-items: flex-start !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-grid,
+html body .about-value-reference-lock-v2 .about-value-grid,
+html body .about-value-grid {
+  display: grid !important;
+  width: 100% !important;
+  max-width: 1110px !important;
+  grid-template-columns: 520px 280px 280px !important;
+  grid-template-rows: 230px 176px !important;
+  gap: 14px !important;
+  justify-content: start !important;
+  align-items: stretch !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card,
+html body .about-value-reference-lock-v2 .about-value-card,
+html body .about-value-card {
+  padding: 31px 32px !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+html body .about-value-reference-lock-v2 .about-value-card-1,
+html body .about-value-card-1 {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 / 3 !important;
+  min-height: 420px !important;
+  height: 420px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+html body .about-value-reference-lock-v2 .about-value-card-2,
+html body .about-value-card-2,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+html body .about-value-reference-lock-v2 .about-value-card-3,
+html body .about-value-card-3 {
+  min-height: 230px !important;
+  height: 230px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+html body .about-value-reference-lock-v2 .about-value-card-4,
+html body .about-value-card-4 {
+  grid-column: 2 / 4 !important;
+  grid-row: 2 / 3 !important;
+  min-height: 176px !important;
+  height: 176px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-value-content,
+html body .about-value-card-1 .about-value-content {
+  width: 390px !important;
+  max-width: 390px !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-value-content,
+html body .about-value-card-2 .about-value-content,
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-value-content,
+html body .about-value-card-3 .about-value-content {
+  width: 168px !important;
+  max-width: 168px !important;
+  z-index: 50 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-value-content,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-value-content,
+html body .about-value-card-4 .about-value-content {
+  width: 315px !important;
+  max-width: 315px !important;
+  z-index: 50 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 p,
+html body .about-value-reference-lock-v2 .about-value-card-4 p,
+html body .about-value-card-4 p {
+  width: 315px !important;
+  max-width: 315px !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+  font-weight: 750 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-1 .about-radar,
+html body .about-value-reference-lock-v2 .about-value-card-1 .about-radar,
+html body .about-value-card-1 .about-radar {
+  inset: auto 38px 36px auto !important;
+  width: 270px !important;
+  height: 270px !important;
+  opacity: 0.78 !important;
+  transform: none !important;
+  z-index: 18 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-2 .about-manual-quality-diagram,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(2) .about-manual-quality-diagram,
+html body .about-value-reference-lock-v2 .about-value-card-2 .about-manual-quality-diagram,
+html body .about-value-card-2 .about-manual-quality-diagram {
+  top: 54% !important;
+  right: -2px !important;
+  width: 152px !important;
+  height: 64px !important;
+  transform: translateY(-50%) perspective(360px) rotateY(-8deg) skew(-3deg) !important;
+  opacity: 0.95 !important;
+  z-index: 28 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-reference-visual,
+html body .about-value-card-3 .about-scale-reference-visual {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  right: 7px !important;
+  bottom: 18px !important;
+  width: 104px !important;
+  height: 104px !important;
+  opacity: 0.92 !important;
+  z-index: 28 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-reference-visual,
+html body main.about-page > section:nth-of-type(2) .about-value-card:nth-child(4) .about-copilot-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+html body .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-visual {
+  position: absolute !important;
+  display: block !important;
+  visibility: visible !important;
+  inset: 50% 22px auto auto !important;
+  width: 248px !important;
+  height: 82px !important;
+  opacity: 1 !important;
+  transform: translateY(-50%) !important;
+  overflow: visible !important;
+  z-index: 26 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual svg,
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual svg,
+html body .about-value-card-4 .about-copilot-reference-visual svg,
+html body .about-value-card-4 .about-copilot-visual svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: visible !important;
+  opacity: 1 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-copilot-center-line,
+html body .about-value-reference-lock-v2 .about-copilot-center-line,
+html body .about-copilot-center-line {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual path[stroke*="243"],
+html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual path[stroke*="243"],
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual path[stroke*="243"],
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual path[stroke*="243"],
+html body .about-value-card-4 .about-copilot-reference-visual path[stroke*="243"],
+html body .about-value-card-4 .about-copilot-visual path[stroke*="243"] {
+  stroke: rgba(255, 255, 255, 0.08) !important;
+  stroke-width: 1px !important;
+}
+
+@media (max-width: 1130px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid,
+  html body .about-value-grid {
+    max-width: 760px !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-4,
+  html body .about-value-card-4 {
+    grid-column: 1 / -1 !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+  html body .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-card-4 .about-copilot-visual {
+    right: 26px !important;
+    width: 248px !important;
+    height: 82px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  html body main.about-page > section:nth-of-type(2) .about-value-grid,
+  html body .about-value-reference-lock-v2 .about-value-grid,
+  html body .about-value-grid {
+    max-width: 340px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-1,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-2,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-3,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4,
+  html body .about-value-reference-lock-v2 .about-value-card-1,
+  html body .about-value-reference-lock-v2 .about-value-card-2,
+  html body .about-value-reference-lock-v2 .about-value-card-3,
+  html body .about-value-reference-lock-v2 .about-value-card-4 {
+    grid-column: 1 / -1 !important;
+    min-height: 220px !important;
+    height: 220px !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card .about-value-content,
+  html body .about-value-reference-lock-v2 .about-value-card .about-value-content,
+  html body .about-value-card .about-value-content {
+    width: min(72%, 260px) !important;
+    max-width: min(72%, 260px) !important;
+  }
+
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-reference-visual,
+  html body main.about-page > section:nth-of-type(2) .about-value-card-4 .about-copilot-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-visual,
+  html body .about-value-card-4 .about-copilot-reference-visual,
+  html body .about-value-card-4 .about-copilot-visual {
+    right: 8px !important;
+    width: 198px !important;
+    height: 68px !important;
+  }
+}
+
+/* Co-Pilot diagram motion: animated connection without the orange center line. */
+html body .about-copilot-warm-field {
+  animation: about-copilot-field-breathe 3.6s ease-in-out infinite !important;
+  transform-origin: center !important;
+}
+
+html body .about-copilot-loop {
+  stroke-dasharray: none !important;
+  animation: about-copilot-loop-glow 2.8s ease-in-out infinite !important;
+}
+
+html body .about-copilot-loop-bottom {
+  animation-delay: -1.4s !important;
+}
+
+html body .about-copilot-loop-runner {
+  stroke-dasharray: 28 180 !important;
+  stroke-dashoffset: 0 !important;
+  opacity: 0 !important;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.18)) !important;
+  animation: about-copilot-runner-flow 3.2s linear infinite !important;
+}
+
+html body .about-copilot-loop-runner-bottom {
+  animation-delay: -1.6s !important;
+}
+
+html body .about-copilot-left-node,
+html body .about-copilot-right-node {
+  animation: about-copilot-node-pulse 2.8s ease-in-out infinite !important;
+  transform-box: fill-box !important;
+  transform-origin: center !important;
+}
+
+html body .about-copilot-right-node {
+  animation-delay: 1.4s !important;
+}
+
+html body .about-copilot-left-node circle {
+  animation: about-copilot-orange-dot 1.8s ease-in-out infinite !important;
+}
+
+html body .about-copilot-right-node rect:nth-child(2) {
+  animation: about-copilot-screen-flicker 3.2s ease-in-out infinite !important;
+}
+
+@keyframes about-copilot-field-breathe {
+  0%,
+  100% {
+    opacity: 0.42;
+    transform: scaleX(0.94);
+  }
+
+  50% {
+    opacity: 0.78;
+    transform: scaleX(1.04);
+  }
+}
+
+@keyframes about-copilot-loop-flow {
+  0% {
+    stroke-dashoffset: 0;
+  }
+
+  100% {
+    stroke-dashoffset: -197;
+  }
+}
+
+@keyframes about-copilot-runner-flow {
+  0% {
+    opacity: 0;
+    stroke-dashoffset: 0;
+  }
+
+  12% {
+    opacity: 0.95;
+  }
+
+  48% {
+    opacity: 0.95;
+  }
+
+  68%,
+  100% {
+    opacity: 0;
+    stroke-dashoffset: -208;
+  }
+}
+
+@keyframes about-copilot-loop-glow {
+  0%,
+  100% {
+    stroke-opacity: 0.18;
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  50% {
+    stroke-opacity: 0.42;
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.16));
+  }
+}
+
+@keyframes about-copilot-node-pulse {
+  0%,
+  100% {
+    opacity: 0.78;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.045);
+  }
+}
+
+@keyframes about-copilot-orange-dot {
+  0%,
+  100% {
+    opacity: 0.64;
+    filter: drop-shadow(0 0 0 rgba(243, 112, 34, 0));
+  }
+
+  45% {
+    opacity: 1;
+    filter: drop-shadow(0 0 7px rgba(243, 112, 34, 0.55));
+  }
+}
+
+@keyframes about-copilot-screen-flicker {
+  0%,
+  100% {
+    opacity: 0.72;
+  }
+
+  45%,
+  58% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body .about-copilot-warm-field,
+  html body .about-copilot-loop,
+  html body .about-copilot-loop-runner,
+  html body .about-copilot-left-node,
+  html body .about-copilot-right-node,
+  html body .about-copilot-left-node circle,
+  html body .about-copilot-right-node rect:nth-child(2) {
+    animation: none !important;
+  }
+}
+
+/* Card 04 restore lock: keep the diagram clean, connected, and static. */
+html body .about-value-card-4 .about-copilot-warm-field,
+html body .about-value-card-4 .about-copilot-loop,
+html body .about-value-card-4 .about-copilot-left-node circle,
+html body .about-value-card-4 .about-copilot-right-node rect:nth-child(2) {
+  filter: none !important;
+}
+
+html body .about-value-card-4 .about-copilot-left-node,
+html body .about-value-card-4 .about-copilot-right-node {
+  animation: none !important;
+  filter: none !important;
+}
+
+html body .about-value-card-4 .about-copilot-warm-field {
+  opacity: 0.78 !important;
+  transform: none !important;
+}
+
+html body .about-value-card-4 .about-copilot-loop-top {
+  display: block !important;
+  visibility: visible !important;
+  stroke: rgba(255, 255, 255, 0.26) !important;
+  stroke-opacity: 1 !important;
+  stroke-dasharray: none !important;
+  stroke-dashoffset: 0 !important;
+}
+
+html body .about-value-card-4 .about-copilot-loop-bottom {
+  display: block !important;
+  visibility: visible !important;
+  stroke: rgba(255, 255, 255, 0.2) !important;
+  stroke-opacity: 1 !important;
+  stroke-dasharray: none !important;
+  stroke-dashoffset: 0 !important;
+}
+
+html body .about-value-card-4 .about-copilot-loop-runner {
+  display: none !important;
+}
+
+html body .about-value-card-4 .about-copilot-reference-diagram,
+html body .about-value-card-4 .about-copilot-left-node,
+html body .about-value-card-4 .about-copilot-right-node,
+html body .about-value-card-4 .about-copilot-left-node *,
+html body .about-value-card-4 .about-copilot-right-node * {
+  display: revert !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+html body .about-value-card-4 .about-copilot-left-node,
+html body .about-value-card-4 .about-copilot-right-node {
+  transform-box: view-box !important;
+}
+
+html body .about-value-card-4 .about-copilot-left-node {
+  transform: translate(24px, 31px) !important;
+}
+
+html body .about-value-card-4 .about-copilot-right-node {
+  transform: translate(200px, 31px) !important;
+}
+
+/* Card 04 animation-only lock: same diagram, only the light effect moves. */
+html body .about-value-card-4 .about-copilot-warm-field {
+  animation: about-card4-field-glow 3.4s ease-in-out infinite !important;
+}
+
+html body .about-value-card-4 .about-copilot-loop-top,
+html body .about-value-card-4 .about-copilot-loop-bottom {
+  animation: about-card4-loop-light 2.7s ease-in-out infinite !important;
+}
+
+html body .about-value-card-4 .about-copilot-loop-bottom {
+  animation-delay: -1.35s !important;
+}
+
+html body .about-value-card-4 .about-copilot-left-node circle {
+  animation: about-card4-dot-light 2.2s ease-in-out infinite !important;
+}
+
+html body .about-value-card-4 .about-copilot-right-node rect:nth-child(2),
+html body .about-value-card-4 .about-copilot-right-node rect:nth-child(3) {
+  animation: about-card4-screen-light 2.8s ease-in-out infinite !important;
+}
+
+html body .about-value-card-4 .about-copilot-center-line {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+@keyframes about-card4-field-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(243, 112, 34, 0));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 8px rgba(243, 112, 34, 0.16));
+  }
+}
+
+@keyframes about-card4-loop-light {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.18));
+  }
+}
+
+@keyframes about-card4-dot-light {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 1px rgba(243, 112, 34, 0.2));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 8px rgba(243, 112, 34, 0.7));
+  }
+}
+
+@keyframes about-card4-screen-light {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.18));
+  }
+}
+
+/* Card 04 visible pulse lock: no geometry changes, only light/opacity. */
+html body main.about-page .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-reference-visual,
+html body .about-value-card-4 .about-copilot-reference-visual {
+  animation: about-card4-whole-soft-glow 2.6s ease-in-out infinite !important;
+}
+
+html body main.about-page .about-value-card-4 .about-copilot-warm-field,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-warm-field,
+html body .about-value-card-4 .about-copilot-warm-field {
+  animation: about-card4-visible-field-pulse 2.6s ease-in-out infinite !important;
+}
+
+html body main.about-page .about-value-card-4 .about-copilot-loop-top,
+html body main.about-page .about-value-card-4 .about-copilot-loop-bottom,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-loop-top,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-loop-bottom,
+html body .about-value-card-4 .about-copilot-loop-top,
+html body .about-value-card-4 .about-copilot-loop-bottom {
+  animation: about-card4-visible-loop-pulse 2.6s ease-in-out infinite !important;
+}
+
+html body main.about-page .about-value-card-4 .about-copilot-left-node > rect:first-child,
+html body main.about-page .about-value-card-4 .about-copilot-right-node > rect:first-child,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-left-node > rect:first-child,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-right-node > rect:first-child,
+html body .about-value-card-4 .about-copilot-left-node > rect:first-child,
+html body .about-value-card-4 .about-copilot-right-node > rect:first-child {
+  animation: about-card4-visible-node-pulse 2.6s ease-in-out infinite !important;
+}
+
+html body main.about-page .about-value-card-4 .about-copilot-left-node circle,
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-left-node circle,
+html body .about-value-card-4 .about-copilot-left-node circle {
+  animation: about-card4-visible-dot-pulse 1.8s ease-in-out infinite !important;
+}
+
+html body main.about-page .about-value-card-4 .about-copilot-right-node rect:nth-child(2),
+html body main.about-page .about-value-card-4 .about-copilot-right-node rect:nth-child(3),
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-right-node rect:nth-child(2),
+html body .about-value-reference-lock-v2 .about-value-card-4 .about-copilot-right-node rect:nth-child(3),
+html body .about-value-card-4 .about-copilot-right-node rect:nth-child(2),
+html body .about-value-card-4 .about-copilot-right-node rect:nth-child(3) {
+  animation: about-card4-visible-screen-pulse 2.1s ease-in-out infinite !important;
+}
+
+@keyframes about-card4-whole-soft-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.11));
+  }
+}
+
+@keyframes about-card4-visible-field-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    filter: drop-shadow(0 0 0 rgba(243, 112, 34, 0));
+  }
+
+  50% {
+    opacity: 0.96;
+    filter: drop-shadow(0 0 14px rgba(243, 112, 34, 0.2));
+  }
+}
+
+@keyframes about-card4-visible-loop-pulse {
+  0%,
+  100% {
+    stroke-opacity: 0.32;
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  50% {
+    stroke-opacity: 0.82;
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.24));
+  }
+}
+
+@keyframes about-card4-visible-node-pulse {
+  0%,
+  100% {
+    stroke: rgba(255, 255, 255, 0.2);
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  50% {
+    stroke: rgba(255, 255, 255, 0.46);
+    filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.16));
+  }
+}
+
+@keyframes about-card4-visible-dot-pulse {
+  0%,
+  100% {
+    fill-opacity: 0.72;
+    filter: drop-shadow(0 0 1px rgba(243, 112, 34, 0.24));
+  }
+
+  50% {
+    fill-opacity: 1;
+    filter: drop-shadow(0 0 9px rgba(243, 112, 34, 0.82));
+  }
+}
+
+@keyframes about-card4-visible-screen-pulse {
+  0%,
+  100% {
+    fill-opacity: 0.45;
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  50% {
+    fill-opacity: 0.95;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.22));
+  }
+}
+
+/* Card 03 dot-only pulse: do not animate the orange cross/core. */
+html body main.about-page .about-value-card-3 .about-scale-clean-dot,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot,
+html body .about-value-card-3 .about-scale-clean-dot {
+  animation: about-card3-dot-soft-pulse 2.2s ease-in-out infinite !important;
+  transform-box: fill-box !important;
+  transform-origin: center !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(2),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(2),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(2) {
+  animation-delay: -0.35s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(3),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(3),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(3) {
+  animation-delay: -0.7s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(4),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(4),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(4) {
+  animation-delay: -1.05s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(5),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(5),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(5) {
+  animation-delay: -1.4s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-core,
+html body main.about-page .about-value-card-3 .about-scale-clean-core *,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-core,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-core *,
+html body .about-value-card-3 .about-scale-clean-core,
+html body .about-value-card-3 .about-scale-clean-core * {
+  animation: none !important;
+  transform: none !important;
+}
+
+@keyframes about-card3-dot-soft-pulse {
+  0%,
+  100% {
+    opacity: 0.48;
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  45%,
+  55% {
+    opacity: 1;
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.42));
+  }
+}
+
+/* About specialties heading: Inter small-capital lock. */
+html body main.about-page h3.about-specialties-heading,
+html body .about-page h3.about-specialties-heading {
+  color: #ff7424 !important;
+  -webkit-text-fill-color: #ff7424 !important;
+  font-family: Inter, Arial, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(22px, 3.2vw, 42px) !important;
+  font-variant-caps: all-small-caps !important;
+  font-feature-settings: "smcp" 1, "c2sc" 1 !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.04em !important;
+  line-height: 1 !important;
+  text-transform: none !important;
+  white-space: nowrap !important;
+}
+
+/* About specialties list: one-line desktop rows like the reference. */
+html body main.about-page .about-specialties-list,
+html body .about-page .about-specialties-list,
+html body main.about-page h3.about-specialties-heading + div,
+html body .about-page h3.about-specialties-heading + div {
+  display: grid !important;
+  grid-template-columns: max-content max-content !important;
+  column-gap: clamp(54px, 8vw, 112px) !important;
+  row-gap: 19px !important;
+  align-items: start !important;
+  width: max-content !important;
+  max-width: 100% !important;
+}
+
+html body main.about-page .about-specialties-list > .group,
+html body .about-page .about-specialties-list > .group,
+html body main.about-page h3.about-specialties-heading + div > .group,
+html body .about-page h3.about-specialties-heading + div > .group {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+  min-width: 0 !important;
+  width: max-content !important;
+}
+
+html body main.about-page .about-specialty-text,
+html body .about-page .about-specialty-text,
+html body main.about-page .about-specialties-list span,
+html body .about-page .about-specialties-list span {
+  display: inline-block !important;
+  width: auto !important;
+  max-width: none !important;
+  white-space: nowrap !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+  font-family: Inter, Arial, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.18 !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page .about-specialties-list,
+  html body .about-page .about-specialties-list,
+  html body main.about-page h3.about-specialties-heading + div,
+  html body .about-page h3.about-specialties-heading + div {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+  }
+
+  html body main.about-page .about-specialty-text,
+  html body .about-page .about-specialty-text,
+  html body main.about-page .about-specialties-list span,
+  html body .about-page .about-specialties-list span {
+    white-space: normal !important;
+  }
+}
+
+/* Card 03 visible dot pulse lock: no geometry changes, only glow/opacity. */
+html body main.about-page .about-value-card-3 .about-scale-clean-dot,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot,
+html body .about-value-card-3 .about-scale-clean-dot {
+  animation: about-card3-dot-visible-pulse 1.65s ease-in-out infinite !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(2),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(2),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(2) {
+  animation-delay: 0.18s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(3),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(3),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(3) {
+  animation-delay: 0.36s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(4),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(4),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(4) {
+  animation-delay: 0.54s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-dot:nth-of-type(5),
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-dot:nth-of-type(5),
+html body .about-value-card-3 .about-scale-clean-dot:nth-of-type(5) {
+  animation-delay: 0.72s !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-core circle,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-core circle,
+html body .about-value-card-3 .about-scale-clean-core circle {
+  animation: about-card3-core-visible-pulse 1.9s ease-in-out infinite !important;
+}
+
+html body main.about-page .about-value-card-3 .about-scale-clean-orbit,
+html body main.about-page .about-value-card-3 .about-scale-clean-boundary,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-orbit,
+html body .about-value-reference-lock-v2 .about-value-card-3 .about-scale-clean-boundary,
+html body .about-value-card-3 .about-scale-clean-orbit,
+html body .about-value-card-3 .about-scale-clean-boundary {
+  animation: about-card3-orbit-visible-pulse 2.4s ease-in-out infinite !important;
+}
+
+@keyframes about-card3-dot-visible-pulse {
+  0%,
+  100% {
+    opacity: 0.48;
+    filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0));
+  }
+
+  45%,
+  58% {
+    opacity: 1;
+    filter:
+      drop-shadow(0 0 5px rgba(255, 255, 255, 0.72))
+      drop-shadow(0 0 12px rgba(255, 255, 255, 0.22));
+  }
+}
+
+/* REAL LAST LOCK: specialty items must stay one line in browser. */
+html body main.about-page .about-specialties-list,
+html body .about-page .about-specialties-list,
+html body main.about-page h3.about-specialties-heading + div,
+html body .about-page h3.about-specialties-heading + div {
+  display: grid !important;
+  grid-template-columns: max-content max-content !important;
+  column-gap: clamp(34px, 5vw, 72px) !important;
+  row-gap: 18px !important;
+  width: max-content !important;
+  max-width: none !important;
+}
+
+html body main.about-page .about-specialties-list > .group,
+html body .about-page .about-specialties-list > .group,
+html body main.about-page h3.about-specialties-heading + div > .group,
+html body .about-page h3.about-specialties-heading + div > .group {
+  width: max-content !important;
+  min-width: max-content !important;
+  max-width: none !important;
+}
+
+html body main.about-page .about-specialty-text,
+html body .about-page .about-specialty-text,
+html body main.about-page .about-specialties-list span,
+html body .about-page .about-specialties-list span {
+  display: inline-block !important;
+  width: max-content !important;
+  min-width: max-content !important;
+  max-width: none !important;
+  white-space: nowrap !important;
+  text-wrap: nowrap !important;
+  overflow-wrap: normal !important;
+  word-break: keep-all !important;
+  font-family: Inter, Arial, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(11px, 1.1vw, 13px) !important;
+  line-height: 1.28 !important;
+}
+
+@media (max-width: 760px) {
+  html body main.about-page .about-specialties-list,
+  html body .about-page .about-specialties-list,
+  html body main.about-page h3.about-specialties-heading + div,
+  html body .about-page h3.about-specialties-heading + div {
+    grid-template-columns: max-content !important;
+    width: max-content !important;
+    max-width: none !important;
+  }
+
+  html body main.about-page .about-specialty-text,
+  html body .about-page .about-specialty-text,
+  html body main.about-page .about-specialties-list span,
+  html body .about-page .about-specialties-list span {
+    white-space: nowrap !important;
+    text-wrap: nowrap !important;
+    font-size: 11px !important;
+  }
+}
+
+@keyframes about-card3-core-visible-pulse {
+  0%,
+  100% {
+    fill-opacity: 0.86;
+    filter: drop-shadow(0 0 4px rgba(243, 112, 34, 0.26));
+  }
+
+  50% {
+    fill-opacity: 1;
+    filter:
+      drop-shadow(0 0 9px rgba(243, 112, 34, 0.82))
+      drop-shadow(0 0 18px rgba(243, 112, 34, 0.28));
+  }
+}
+
+@keyframes about-card3-orbit-visible-pulse {
+  0%,
+  100% {
+    stroke-opacity: 0.38;
+  }
+
+  50% {
+    stroke-opacity: 0.82;
+  }
+}
+
+/* Shared footer final typography: Manrope, bright white, bigger readable sizing. */
+html body footer .footer-main-wrap,
+html body footer .footer-main-wrap * {
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-synthesis: none !important;
+  text-rendering: geometricPrecision !important;
+  -webkit-font-smoothing: antialiased !important;
+}
+
+html body footer .footer-main-wrap {
+  max-width: 1068px !important;
+}
+
+html body footer .footer-main-grid {
+  align-items: start !important;
+  grid-template-columns: 320px 136px 220px 260px !important;
+}
+
+html body footer .footer-heading,
+html body main.about-page footer .footer-heading,
+html body main.projects-page footer .footer-heading,
+html body main.project-detail-page footer .footer-heading {
+  margin-bottom: 28px !important;
+  color: #ff7424 !important;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 14.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.16em !important;
+  line-height: 1.1 !important;
+  text-transform: uppercase !important;
+  text-shadow: 0 0 18px rgba(255, 116, 36, 0.18) !important;
+}
+
+html body footer .footer-about-copy,
+html body footer .footer-link-list,
+html body footer .footer-link-list li,
+html body footer .footer-link-list a,
+html body footer .footer-link,
+html body main.about-page footer .footer-about-copy,
+html body main.about-page footer .footer-link,
+html body main.about-page footer .footer-link-list,
+html body main.about-page footer li,
+html body main.about-page footer a,
+html body main.projects-page footer .footer-about-copy,
+html body main.projects-page footer .footer-link,
+html body main.projects-page footer .footer-link-list {
+  color: #ffffff !important;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.38 !important;
+  text-shadow: none !important;
+}
+
+html body footer .footer-about-copy {
+  max-width: 342px !important;
+  color: #ffffff !important;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 20px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.48 !important;
+}
+
+html body footer .footer-link-list {
+  display: grid !important;
+  gap: 15px !important;
+}
+
+html body footer .footer-link-list a,
+html body footer .footer-link {
+  display: inline-flex !important;
+  width: fit-content !important;
+  align-items: center !important;
+}
+
+html body footer .footer-link-list a:hover,
+html body footer .footer-link:hover,
+html body footer .footer-legal-link:hover {
+  color: #ff8a3d !important;
+}
+
+html body footer .footer-socials {
+  margin-top: 18px !important;
+}
+
+html body footer .footer-socials a {
+  border-color: rgba(255, 255, 255, 0.24) !important;
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+
+html body footer .footer-bottom-bar,
+html body footer .footer-bottom-bar p,
+html body footer .footer-bottom-bar a,
+html body footer .footer-copyright,
+html body footer .footer-legal-link {
+  color: #ffffff !important;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.1em !important;
+}
+
+@media (max-width: 768px) {
+  html body footer .footer-main-wrap {
+    max-width: 100% !important;
+  }
+
+  html body footer .footer-main-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  html body footer .footer-heading {
+    margin-bottom: 18px !important;
+    font-size: 13.5px !important;
+  }
+
+  html body footer .footer-about-copy,
+  html body footer .footer-link-list,
+  html body footer .footer-link-list li,
+  html body footer .footer-link-list a,
+  html body footer .footer-link {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+  }
+
+  html body footer .footer-link-list {
+    gap: 14px !important;
+  }
+
+html body footer .footer-about-copy {
+    max-width: 320px !important;
+    font-size: 17px !important;
+    line-height: 1.55 !important;
+  }
+}
+
+/* Blog hero kicker: match the Contact Us heading treatment. */
+html body .blog-hero-page .blog-hero-kicker {
+  position: relative !important;
+  display: inline-block !important;
+  width: max-content !important;
+  margin-bottom: 22px !important;
+  padding-bottom: 11px !important;
+  color: #ff8a2a !important;
+  font-family: Inter, "Inter var", ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(18px, 1.7vw, 24px) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.28em !important;
+  line-height: 1 !important;
+  text-transform: uppercase !important;
+  -webkit-text-fill-color: #ff8a2a !important;
+  -webkit-text-stroke: 0 !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+
+html body .blog-hero-page .blog-hero-kicker::after {
+  position: absolute !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  width: 72% !important;
+  height: 3px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #ff8a2a 0%, rgba(255, 138, 42, 0.16) 100%) !important;
+  box-shadow: 0 0 18px rgba(255, 122, 31, 0.34) !important;
+  content: "" !important;
+}
+
+/* Contact intro block: brighter Manrope text, tighter spacing, larger portraits. */
+html body #contact > .relative.z-10 > .grid > div:first-child,
+html body #contact > .relative.z-10 > .grid > div:first-child * {
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:first-child {
+  margin-bottom: 14px !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child p {
+  max-width: 470px !important;
+  margin-bottom: 0 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.01em !important;
+  line-height: 1.5 !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(2) {
+  margin-bottom: 18px !important;
+  gap: 18px !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(2) > div:not(.hidden) {
+  gap: 10px !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(2) .h-8.w-8 {
+  width: 50px !important;
+  height: 50px !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(2) span:first-child {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(2) span:last-child {
+  color: rgba(255, 255, 255, 0.86) !important;
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.86) !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(3) {
+  margin-bottom: 28px !important;
+  gap: 10px !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(3) > div {
+  align-items: flex-start !important;
+  gap: 12px !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(3) .h-5.w-5 {
+  width: 20px !important;
+  height: 20px !important;
+  margin-top: 1px !important;
+  background: rgba(255, 255, 255, 0.22) !important;
+}
+
+html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(3) span {
+  max-width: 470px !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.005em !important;
+  line-height: 1.42 !important;
+}
+
+@media (max-width: 640px) {
+  html body #contact > .relative.z-10 > .grid > div:first-child p {
+    font-size: 15px !important;
+  }
+
+  html body #contact > .relative.z-10 > .grid > div:first-child > div:nth-child(2) .h-8.w-8 {
+    width: 44px !important;
+    height: 44px !important;
+  }
+}
+
+/* Footer bottom: match upper footer weight, brighter white, larger readable text. */
+html body footer .footer-bottom-bar {
+  min-height: 64px !important;
+  padding-top: 26px !important;
+  color: #ffffff !important;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+}
+
+html body footer .footer-copyright,
+html body footer .footer-copyright span,
+html body footer .footer-bottom-bar p,
+html body footer .footer-bottom-bar a,
+html body footer .footer-legal-link {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  line-height: 1.25 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+html body footer .footer-globe-wrap,
+html body footer .footer-copy-mark {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+html body footer .footer-globe-wrap svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+html body footer .footer-legal-links {
+  gap: 36px !important;
+}
+
+@media (max-width: 640px) {
+  html body footer .footer-bottom-bar,
+  html body footer .footer-copyright,
+  html body footer .footer-copyright span,
+  html body footer .footer-bottom-bar p,
+  html body footer .footer-bottom-bar a,
+  html body footer .footer-legal-link {
+    font-size: 12px !important;
+  }
+
+  html body footer .footer-legal-links {
+    gap: 18px !important;
+  }
+}
+
+/* Project headings: keep hero, cards, and next-project titles on one clean line. */
+html body .project-detail-page .project-detail-hero {
+  padding-left: clamp(22px, 4vw, 58px) !important;
+  padding-right: clamp(22px, 4vw, 58px) !important;
+}
+
+html body .project-detail-page .project-detail-narrow.project-detail-hero-layout {
+  width: 100% !important;
+  max-width: 1240px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+html body .project-detail-page .project-detail-hero-layout {
+  grid-template-columns: minmax(0, 0.98fr) minmax(420px, 0.62fr) !important;
+  gap: clamp(34px, 4.4vw, 64px) !important;
+}
+
+html body .project-detail-page .project-detail-hero-copy {
+  min-width: 0 !important;
+}
+
+html body .project-detail-page h1.project-detail-title,
+html body .project-detail-page .project-detail-title {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Montserrat, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(30px, 2.7vw, 43px) !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.045em !important;
+  line-height: 1.04 !important;
+  text-overflow: clip !important;
+  text-wrap: nowrap !important;
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+}
+
+html body .project-detail-page .project-detail-hero-preview {
+  justify-self: end !important;
+  min-width: 0 !important;
+  width: min(100%, 520px) !important;
+  max-width: 520px !important;
+  filter: drop-shadow(0 0 18px rgba(255, 116, 36, 0.38)) drop-shadow(0 0 42px rgba(255, 116, 36, 0.22)) !important;
+}
+
+html body .project-detail-page .project-detail-hero-preview-inner {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  display: block !important;
+  width: 100% !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+  border: 4px solid #ff8a2a !important;
+  border-radius: 16px !important;
+  background: transparent !important;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.22) inset,
+    0 0 18px rgba(255, 138, 42, 0.78),
+    0 0 44px rgba(255, 116, 36, 0.52),
+    0 0 86px rgba(255, 116, 36, 0.25),
+    0 24px 58px rgba(0, 0, 0, 0.58) !important;
+}
+
+html body .project-detail-page .project-detail-hero-preview-inner:focus-visible,
+html body .projects-page .archive-card:focus-visible,
+html body .blog-detail-share-btn:focus-visible {
+  outline: 3px solid rgba(255, 138, 42, 0.92) !important;
+  outline-offset: 5px !important;
+}
+
+html body .projects-page .projects-card-title {
+  display: block !important;
+  width: 100% !important;
+  min-height: 24px !important;
+  overflow: hidden !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif !important;
+  font-size: clamp(16px, 1.18vw, 20px) !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.03em !important;
+  line-height: 1.15 !important;
+  text-overflow: ellipsis !important;
+  text-wrap: nowrap !important;
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+}
+
+html body .projects-page .archive-card {
+  display: block !important;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+html body .project-detail-page .blog-next-title.project-next-title-one-line {
+  overflow: visible !important;
+  text-wrap: nowrap !important;
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+}
+
+@media (max-width: 1023px) {
+  html body .project-detail-page .project-detail-hero-layout {
+    grid-template-columns: 1fr !important;
+  }
+
+  html body .project-detail-page .project-detail-hero-preview {
+    justify-self: center !important;
+    width: min(100%, 520px) !important;
+    max-width: 520px !important;
+  }
+
+  html body .project-detail-page h1.project-detail-title,
+  html body .project-detail-page .project-detail-title {
+    font-size: clamp(31px, 8vw, 54px) !important;
+    text-overflow: clip !important;
+  }
+}
+
+@media (max-width: 640px) {
+  html body .project-detail-page h1.project-detail-title,
+  html body .project-detail-page .project-detail-title {
+    font-size: clamp(25px, 7.2vw, 34px) !important;
+    letter-spacing: -0.045em !important;
+  }
+
+  html body .projects-page .projects-card-title {
+    min-height: 22px !important;
+    font-size: 18px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body .page-transition-wipe,
+  html body .page-transition-panel,
+  html body .project-detail-page .project-detail-hero-preview,
+  html body .projects-page .archive-card,
+  html body .projects-page .archive-card * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Image reliability lock: cards must show visible artwork, never an empty dark panel. */
+html body .blog-hero-page .blog-index-section .blog-card-image,
+html body .projects-page .archive-image,
+html body .featured-projects-grid-section .featured-image,
+html body .project-detail-page .project-detail-hero-preview-inner,
+html body .project-detail-page .project-detail-showcase {
+  background: #f4f0e8 !important;
+}
+
+html body .blog-hero-page .blog-index-section .blog-card-image img,
+html body .blog-hero-page .blog-index-section .blog-card-image .blog-card-thumb,
+html body .projects-page .archive-image img,
+html body .featured-projects-grid-section .featured-image img,
+html body .featured-projects-grid-section .featured-project-image,
+html body .project-detail-page .project-detail-hero-preview-inner img,
+html body .project-detail-page .project-detail-showcase img {
+  position: relative !important;
+  z-index: 1 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 100% !important;
+  min-height: 100% !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+html body .blog-hero-page .blog-index-section .blog-card-image .blog-card-log,
+html body .projects-page .archive-image .archive-cap-pill {
+  z-index: 3 !important;
+}
+
+/* Mobile responsive lock: featured project cards must stay inside the viewport. */
+@media (max-width: 900px) {
+  html,
+  body,
+  #root {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+  }
+
+  html body .featured-projects-grid-section {
+    overflow-x: hidden !important;
+    padding-inline: 16px !important;
+  }
+
+  html body .featured-projects-grid-section .featured-panel {
+    width: 100% !important;
+    max-width: calc(100vw - 32px) !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  html body .featured-projects-grid-section .featured-panel > div:nth-child(2) {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 22px !important;
+    padding: 28px 20px 84px !important;
+  }
+
+  html body .featured-projects-grid-section .featured-project-copy-column {
+    order: 1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  html body .featured-projects-grid-section .featured-project-visual {
+    order: 2 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    justify-content: center !important;
+  }
+
+  html body .featured-projects-grid-section .featured-project-name {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+    overflow-wrap: normal !important;
+    font-size: clamp(22px, 6.2vw, 38px) !important;
+    line-height: 1.02 !important;
+    text-wrap: nowrap !important;
+    white-space: nowrap !important;
+    word-break: keep-all !important;
+  }
+
+  html body .featured-projects-grid-section .featured-project-copy {
+    max-width: 100% !important;
+  }
+
+  html body .featured-projects-grid-section .featured-image {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: clamp(190px, 54vw, 292px) !important;
+  }
+
+  html body .featured-projects-grid-section .featured-image-zoom {
+    width: calc(100% - 20px) !important;
+    height: calc(100% - 20px) !important;
+    margin: 10px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  html body .blog-detail-page .blog-detail-hero-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html body .blog-detail-page .blog-detail-hero-visual,
+  html body .blog-detail-page .blog-detail-hero-visual-inner {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}

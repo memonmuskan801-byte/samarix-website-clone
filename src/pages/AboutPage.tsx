@@ -18,15 +18,15 @@ import {
 export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => void }) {
   const valueRuntimeCss = `
     .about-page .about-value-grid {
-      max-width: 764px !important;
-      grid-template-columns: 370px 187px 187px !important;
-      grid-template-rows: 178px 154px !important;
-      gap: 10px !important;
+      max-width: 1110px !important;
+      grid-template-columns: 520px 280px 280px !important;
+      grid-template-rows: 252px 204px !important;
+      gap: 14px !important;
     }
 
     .about-page .about-value-card {
-      padding: 26px 25px !important;
-      border-radius: 10px !important;
+      padding: 32px !important;
+      border-radius: 14px !important;
       overflow: hidden !important;
       isolation: isolate !important;
       border: 1px solid rgba(255, 255, 255, 0.14) !important;
@@ -45,144 +45,222 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
       max-width: none !important;
     }
 
+    .about-page .about-value-card-1 {
+      display: flex !important;
+      grid-column: 1 / 2 !important;
+      grid-row: 1 / 3 !important;
+    }
+
     .about-page .about-value-card-1 .about-value-content {
-      width: 328px !important;
-      max-width: 328px !important;
+      width: 390px !important;
+      max-width: 390px !important;
     }
 
     .about-page .about-value-card-2 .about-value-content,
     .about-page .about-value-card-3 .about-value-content {
-      width: 154px !important;
-      max-width: 154px !important;
+      width: 170px !important;
+      max-width: 170px !important;
     }
 
     .about-page .about-value-card-4 .about-value-content {
-      width: 238px !important;
-      max-width: 238px !important;
+      width: 330px !important;
+      max-width: 330px !important;
     }
 
     .about-page .about-value-number,
     .about-page .about-value-number > span {
-      margin-bottom: 18px !important;
-      font-size: 9px !important;
+      margin-bottom: 12px !important;
+      font-size: 8px !important;
       font-weight: 800 !important;
       letter-spacing: 0.08em !important;
       line-height: 1 !important;
     }
 
     .about-page .about-value-card h4 {
-      margin: 0 0 13px !important;
+      margin: 0 0 14px !important;
       font-family: Inter, Roboto, Arial, sans-serif !important;
-      font-size: 19px !important;
+      font-size: 20px !important;
       font-weight: 800 !important;
       letter-spacing: -0.045em !important;
-      line-height: 1.04 !important;
+      line-height: 1.12 !important;
       color: #ffffff !important;
       text-shadow: 0 1px 0 rgba(0, 0, 0, 0.5) !important;
     }
 
     .about-page .about-value-card-2 h4,
     .about-page .about-value-card-3 h4 {
-      font-size: 18px !important;
+      font-size: 20px !important;
     }
 
     .about-page .about-value-card p {
       font-family: Inter, Roboto, Arial, sans-serif !important;
-      font-size: 10.5px !important;
+      font-size: 11px !important;
       font-weight: 700 !important;
-      line-height: 1.5 !important;
+      line-height: 1.55 !important;
       color: rgba(255, 255, 255, 0.72) !important;
     }
 
     .about-page .about-value-card-1 .about-radar {
-      right: 14px !important;
-      bottom: 12px !important;
-      width: 204px !important;
-      height: 204px !important;
-      opacity: 0.88 !important;
-      z-index: 8 !important;
+      display: block !important;
+      visibility: visible !important;
+      right: 15px !important;
+      bottom: 13px !important;
+      width: 292px !important;
+      height: 292px !important;
+      opacity: 0.78 !important;
+      z-index: 12 !important;
     }
 
     .about-page .about-value-card-2 .about-quality-visual {
-      right: -4px !important;
-      bottom: 2px !important;
-      width: 126px !important;
-      height: 126px !important;
-      opacity: 0.94 !important;
-      z-index: 8 !important;
+      display: block !important;
+      visibility: visible !important;
+      right: -5px !important;
+      bottom: 9px !important;
+      width: 150px !important;
+      height: 150px !important;
+      opacity: 0.86 !important;
+      z-index: 12 !important;
     }
 
     .about-page .about-value-card-3 .about-scale-visual {
-      right: -6px !important;
-      bottom: 2px !important;
-      width: 124px !important;
-      height: 124px !important;
-      opacity: 0.94 !important;
-      z-index: 8 !important;
+      display: block !important;
+      visibility: visible !important;
+      right: 20px !important;
+      bottom: 22px !important;
+      width: 104px !important;
+      height: 104px !important;
+      opacity: 0.8 !important;
+      z-index: 12 !important;
     }
 
-    .about-page .about-value-card-4 .about-copilot-live-visual {
+    .about-page .about-value-card-4 .about-copilot-visual {
+      display: block !important;
+      visibility: visible !important;
       top: 50% !important;
-      right: -7px !important;
+      right: 28px !important;
       bottom: auto !important;
       width: 292px !important;
-      height: 122px !important;
-      opacity: 1 !important;
-      z-index: 8 !important;
+      height: 86px !important;
+      opacity: 0.82 !important;
+      z-index: 12 !important;
       transform: translateY(-50%) !important;
       overflow: visible !important;
     }
 
-    .about-page .about-value-card-4 .about-copilot-live-visual svg {
+    .about-page .about-value-card-4 .about-copilot-visual svg {
       width: 100% !important;
       height: 100% !important;
       opacity: 1 !important;
+      overflow: visible !important;
       filter: drop-shadow(0 0 18px rgba(243, 112, 34, 0.22)) !important;
     }
 
-    @media (max-width: 1040px) {
+    .about-page .about-value-card-2 .about-quality-visual svg,
+    .about-page .about-value-card-3 .about-scale-visual svg {
+      display: block !important;
+      width: 100% !important;
+      height: 100% !important;
+      overflow: visible !important;
+      opacity: 1 !important;
+    }
+
+    @media (max-width: 1120px) and (min-width: 901px) {
       .about-page .about-value-grid {
-        max-width: 764px !important;
-        grid-template-columns: 370px 187px 187px !important;
-        grid-template-rows: 178px 154px !important;
+        max-width: 956px !important;
+        grid-template-columns: 421px 254px 254px !important;
+        grid-template-rows: 218px 164px !important;
+        gap: 14px !important;
       }
     }
 
     @media (max-width: 900px) {
       .about-page .about-value-grid {
-        grid-template-columns: 1fr 1fr !important;
+        width: 100% !important;
+        max-width: 640px !important;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
         grid-template-rows: auto !important;
       }
 
       .about-page .about-value-card-1,
       .about-page .about-value-card-4 {
         grid-column: span 2 !important;
-        min-height: 250px !important;
+        min-height: 210px !important;
       }
 
       .about-page .about-value-card-2,
       .about-page .about-value-card-3 {
-        min-height: 220px !important;
+        min-height: 180px !important;
       }
     }
 
     @media (max-width: 640px) {
       .about-page .about-value-grid {
-        grid-template-columns: 1fr !important;
+        max-width: 316px !important;
+        grid-template-columns: 152px 152px !important;
+        grid-template-rows: auto !important;
+        gap: 10px !important;
       }
 
       .about-page .about-value-card-1,
       .about-page .about-value-card-2,
       .about-page .about-value-card-3,
       .about-page .about-value-card-4 {
-        grid-column: auto !important;
-        grid-row: auto !important;
-        min-height: 220px !important;
+        min-height: 145px !important;
+        padding: 20px 20px !important;
+      }
+
+      .about-page .about-value-card-1,
+      .about-page .about-value-card-4 {
+        grid-column: span 2 !important;
       }
 
       .about-page .about-value-card .about-value-content {
-        width: min(74%, 320px) !important;
-        max-width: min(74%, 320px) !important;
+        width: 104px !important;
+        max-width: 104px !important;
+      }
+
+      .about-page .about-value-card-4 .about-value-content {
+        width: 204px !important;
+        max-width: 204px !important;
+      }
+
+      .about-page .about-value-number,
+      .about-page .about-value-number > span {
+        margin-bottom: 12px !important;
+        font-size: 7px !important;
+      }
+
+      .about-page .about-value-card h4,
+      .about-page .about-value-card-2 h4,
+      .about-page .about-value-card-3 h4 {
+        margin-bottom: 9px !important;
+        font-size: 14px !important;
+        line-height: 1.02 !important;
+      }
+
+      .about-page .about-value-card p {
+        font-size: 7px !important;
+        line-height: 1.55 !important;
+      }
+
+      .about-page .about-value-card-2 .about-quality-visual {
+        right: -5px !important;
+        bottom: 8px !important;
+        width: 74px !important;
+        height: 74px !important;
+      }
+
+      .about-page .about-value-card-3 .about-scale-visual {
+        right: -7px !important;
+        bottom: 7px !important;
+        width: 72px !important;
+        height: 72px !important;
+      }
+
+      .about-page .about-value-card-4 .about-copilot-visual {
+        right: -6px !important;
+        width: 162px !important;
+        height: 74px !important;
       }
     }
 
@@ -237,10 +315,10 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
     }
 
     .about-page .about-story-stats-row {
-      border-color: rgba(255, 116, 36, 0.22) !important;
-      outline: 1px solid rgba(255, 116, 36, 0.2) !important;
+      border-color: rgba(255, 255, 255, 0.08) !important;
+      outline: 1px solid rgba(0, 0, 0, 0.85) !important;
       background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012)),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01)),
         #101010 !important;
       box-shadow:
         0 18px 48px rgba(0, 0, 0, 0.5),
@@ -250,15 +328,34 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
     .about-page .about-story-stats-row > div[aria-label] > .about-stat-number {
       color: #ff7424 !important;
       -webkit-text-fill-color: #ff7424 !important;
-      -webkit-text-stroke: 1.05px rgba(255, 169, 92, 0.72) !important;
+      -webkit-text-stroke: 1.05px rgba(0, 0, 0, 0.95) !important;
       font-family: Inter, Roboto, Arial, sans-serif !important;
       font-size: clamp(64px, 5.4vw, 90px) !important;
       font-weight: 800 !important;
-      letter-spacing: -0.055em !important;
-      text-shadow:
-        0 1px 0 rgba(0, 0, 0, 0.48),
-        0 0 4px rgba(255, 116, 36, 0.18) !important;
+      display: inline-block !important;
+      margin-bottom: 12px !important;
+      letter-spacing: 0.035em !important;
+      text-shadow: none !important;
       filter: none !important;
+    }
+
+    .about-page .about-story-stats-row > div[aria-label] > span:first-child {
+      color: #ff7424 !important;
+      -webkit-text-fill-color: #ff7424 !important;
+      -webkit-text-stroke: 1.05px rgba(0, 0, 0, 0.95) !important;
+      paint-order: stroke fill !important;
+      text-shadow: none !important;
+      filter: none !important;
+    }
+
+    .about-page .about-story-stats-row > div[aria-label] > .about-stat-number .about-stat-suffix {
+      display: inline-block !important;
+      font-size: 0.78em !important;
+      font-weight: 900 !important;
+      line-height: 1 !important;
+      margin-left: 0.035em !important;
+      transform: translateY(-0.035em) !important;
+      -webkit-text-stroke: 1px rgba(0, 0, 0, 0.96) !important;
     }
 
     .about-page .about-story-stats-row > div[aria-label] > .about-stat-label {
@@ -267,13 +364,44 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
       font-size: clamp(13px, 0.95vw, 15px) !important;
       font-weight: 700 !important;
       letter-spacing: -0.02em !important;
+      margin-top: 4px !important;
       text-shadow: none !important;
       filter: none !important;
     }
 
     @media (max-width: 760px) {
       .about-results-section .about-specialties-list {
-        grid-template-columns: max-content !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+      }
+
+      .about-results-section .about-specialty-text {
+        white-space: normal !important;
+      }
+
+      .about-page .about-value-reference-lock-v2 {
+        width: 100% !important;
+        max-width: 100% !important;
+        align-items: center !important;
+      }
+
+      .about-page .about-results-section h3 {
+        white-space: normal !important;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .about-page .about-final-hero-title {
+        font-size: clamp(36px, 12vw, 48px) !important;
+      }
+
+      .about-page .about-story-stats-row > div[aria-label] > .about-stat-number {
+        font-size: clamp(48px, 16vw, 64px) !important;
+      }
+
+      .about-page .about-vision-card,
+      .about-page .about-story-live-card {
+        padding: 24px 22px !important;
       }
     }
 
@@ -427,24 +555,24 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
 
   const valueGridStyle: CSSProperties = {
     display: 'grid',
-    gridTemplateColumns: '370px 187px 187px',
-    gridTemplateRows: '178px 154px',
-    gap: 10,
+    gridTemplateColumns: '520px 280px 280px',
+    gridTemplateRows: '252px 204px',
+    gap: 14,
     justifyContent: 'start',
     alignItems: 'stretch',
     width: '100%',
-    maxWidth: 764,
+    maxWidth: 1110,
     margin: '0',
   };
 
   const valueCardStyles: CSSProperties[] = [
-    { gridColumn: '1 / 2', gridRow: '1 / 3' },
+    { display: 'flex', gridColumn: '1 / 2', gridRow: '1 / 3' },
     { gridColumn: '2 / 3', gridRow: '1 / 2' },
     { gridColumn: '3 / 4', gridRow: '1 / 2' },
     { gridColumn: '2 / 4', gridRow: '2 / 3' },
   ];
 
-  const valueContentWidths = ['328px', '154px', '154px', '238px'];
+  const valueContentWidths = ['390px', '170px', '170px', '360px'];
 
   return (
     <main className="about-page min-h-screen overflow-x-hidden bg-[#0b0b0b] font-sans text-white">
@@ -473,7 +601,7 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
       </section>
 
       <section className="relative z-10 bg-[#0a0a0a] px-6 py-8 lg:px-8 lg:py-16" style={{ background: '#080808', paddingTop: 46, paddingBottom: 58 }}>
-        <div className="about-value-reference-lock-v2 mx-auto flex max-w-7xl flex-col gap-16" style={{ maxWidth: 764, gap: 34, alignItems: 'flex-start' }}>
+        <div className="about-value-reference-lock-v2 mx-auto flex max-w-7xl flex-col gap-16" style={{ maxWidth: 1110, gap: 34, alignItems: 'flex-start' }}>
           <div className="max-w-2xl" style={{ maxWidth: 760, width: '100%' }}>
             <h2 className="about-value-prop-title mb-5">
               Value Proposition
@@ -526,14 +654,77 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
                       <span>0</span>
                       <span>{index + 1}</span>
                     </span>
-                    <h4 className="mb-4 text-2xl font-bold leading-tight text-white" style={{ fontSize: index === 0 || index === 3 ? 19 : 18, lineHeight: 1.08, marginBottom: 13, fontFamily: 'Inter, Roboto, Arial, sans-serif', fontWeight: 800 }}>
+                    <h4 className="mb-4 text-2xl font-bold leading-tight text-white" style={{ fontSize: 20, lineHeight: 1.12, marginBottom: 14, fontFamily: 'Inter, Roboto, Arial, sans-serif', fontWeight: 800 }}>
                       {item.title}
                     </h4>
-                    <p className="text-sm leading-relaxed text-white/50" style={{ fontSize: 10.5, lineHeight: 1.5, color: 'rgba(255,255,255,0.72)', fontWeight: 700, fontFamily: 'Inter, Roboto, Arial, sans-serif' }}>
+                    <p className="text-sm leading-relaxed text-white/50" style={{ fontSize: index === 1 || index === 2 ? 10.5 : 11, lineHeight: index === 1 || index === 2 ? 1.5 : 1.55, color: 'rgba(255,255,255,0.72)', fontWeight: 700, fontFamily: 'Inter, Roboto, Arial, sans-serif' }}>
                       {item.description}
                     </p>
                   </div>
-                  <AboutValueVisual index={index} />
+                  {index === 1 ? (
+                    <div className="about-manual-quality-diagram" aria-hidden="true">
+                      <svg className="about-quality-shield-svg" viewBox="0 0 180 76" fill="none">
+                        <defs>
+                          <linearGradient id="aboutQualityPanelGradient" x1="8" y1="38" x2="176" y2="38" gradientUnits="userSpaceOnUse">
+                            <stop stopColor="rgba(255,255,255,0.03)" />
+                            <stop offset="0.7" stopColor="rgba(255,255,255,0.16)" />
+                            <stop offset="1" stopColor="rgba(255,255,255,0.04)" />
+                          </linearGradient>
+                        </defs>
+                        <path
+                          className="about-quality-panel"
+                          d="M8 20C48 10 107 9 170 17L176 52C122 67 59 68 13 58L8 20Z"
+                          fill="url(#aboutQualityPanelGradient)"
+                          stroke="rgba(255,255,255,0.12)"
+                          strokeWidth="1"
+                        />
+                        <path
+                          className="about-quality-shield"
+                          d="M72 18C91 11 117 10 143 18L139 45C129 56 116 63 105 66C94 63 81 56 71 45L72 18Z"
+                          fill="rgba(255,255,255,0.18)"
+                          stroke="rgba(255,255,255,0.22)"
+                          strokeWidth="1.2"
+                        />
+                        <path
+                          className="about-quality-check"
+                          d="M89 40L101 51L127 26"
+                          stroke="rgba(255,255,255,0.86)"
+                          strokeWidth="5"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      </svg>
+                    </div>
+                  ) : null}
+                  {index === 2 ? (
+                    <div className="about-scale-reference-visual" aria-hidden="true">
+                      <svg viewBox="0 0 160 160" fill="none" className="h-full w-full overflow-visible">
+                        <defs>
+                          <filter id="aboutScaleReferenceGlow" x="-60%" y="-60%" width="220%" height="220%">
+                            <feGaussianBlur stdDeviation="4" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                          </filter>
+                        </defs>
+                        <g className="about-scale-clean-diagram" transform="translate(82 82)">
+                          <circle className="about-scale-clean-boundary" r="53" fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth="1" />
+                          <g className="about-scale-clean-orbits">
+                            <ellipse className="about-scale-clean-orbit" rx="44" ry="16" fill="none" stroke="rgba(255,255,255,0.15)" strokeWidth="1" />
+                            <ellipse className="about-scale-clean-orbit" rx="22" ry="46" fill="none" stroke="rgba(255,255,255,0.13)" strokeWidth="1" />
+                          </g>
+                          <g className="about-scale-clean-core">
+                            <circle r="14" fill="#f37022" fillOpacity=".94" filter="url(#aboutScaleReferenceGlow)" />
+                            <path d="M-5.8 -5.8L5.8 5.8M5.8 -5.8L-5.8 5.8" stroke="rgba(255,255,255,0.48)" strokeWidth="2" strokeLinecap="round" />
+                          </g>
+                          <circle className="about-scale-clean-dot" cx="31" cy="-43" r="2.9" fill="rgba(255,255,255,0.38)" />
+                          <circle className="about-scale-clean-dot" cx="-47" cy="24" r="2.8" fill="rgba(255,255,255,0.5)" />
+                          <circle className="about-scale-clean-dot" cx="53" cy="0" r="3" fill="rgba(255,255,255,0.7)" />
+                          <circle className="about-scale-clean-dot" cx="31" cy="43" r="3.4" fill="rgba(255,255,255,0.86)" />
+                          <circle className="about-scale-clean-dot" cx="0" cy="53" r="3.6" fill="rgba(255,255,255,0.96)" />
+                        </g>
+                      </svg>
+                    </div>
+                  ) : null}
+                  {index === 1 || index === 2 ? null : <AboutValueVisual index={index} />}
                 </article>
               );
             })}
@@ -568,14 +759,14 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: Page) => 
 
             <div>
               <h3
-                className="mb-8 whitespace-nowrap text-[14px] uppercase text-samarix"
+                className="about-specialties-heading mb-8 whitespace-nowrap text-[14px] uppercase text-samarix"
                 style={{
-                  fontFamily: 'Roboto, Arial, sans-serif',
-                  fontWeight: 500,
+                  fontFamily: 'Inter, Arial, sans-serif',
+                  fontWeight: 800,
                   letterSpacing: '0.18em',
                 }}
               >
-                What We Specialize In
+                What we specialize in
               </h3>
               <div className="about-specialties-list grid grid-cols-1 gap-x-14 gap-y-5 md:grid-cols-2">
                 {aboutSpecialties.map((item) => (

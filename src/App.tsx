@@ -23,6 +23,7 @@ function App() {
     if (nextPage === page) {
       setPage(nextPage);
       setRouteVersion((version) => version + 1);
+      window.scrollTo({ top: 0, behavior: 'auto' });
       return;
     }
 
@@ -33,10 +34,10 @@ function App() {
         setRouteVersion((version) => version + 1);
         window.scrollTo({ top: 0, behavior: 'auto' });
         setTransitionPhase('reveal');
-      }, 420),
+      }, 720),
       setTimeout(() => {
         setTransitionPhase('idle');
-      }, 1180),
+      }, 1600),
     );
   };
 

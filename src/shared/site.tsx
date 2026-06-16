@@ -64,6 +64,27 @@ const assetImageFiles = [
   'Slider UI_UX Design - Aarti Khunti.jpg',
 ];
 const assetImages = assetImageFiles.map((file) => `/assets/images/${encodeURIComponent(file)}`);
+const blogPreviewImages = [assetImages[9], assetImages[10], assetImages[11]];
+const projectPreviewImages = [
+  assetImages[16],
+  assetImages[1],
+  assetImages[7],
+  assetImages[12],
+  assetImages[13],
+  assetImages[11],
+  assetImages[18],
+  assetImages[5],
+  assetImages[6],
+  assetImages[2],
+  assetImages[15],
+  assetImages[0],
+  assetImages[14],
+  assetImages[3],
+  assetImages[4],
+  assetImages[8],
+  assetImages[10],
+  assetImages[9],
+];
 const heroVideoUrl = 'https://stream.mux.com/NcU3HlHeF7CUL86azTTzpy3Tlb00d6iF3BmCdFslMJYM.m3u8';
 const aboutItems = [
   'Web apps built for real business workflows',
@@ -76,9 +97,9 @@ const aboutItems = [
   'UX decisions backed by behavior, not guesswork',
 ];
 const stats = [
-  { value: '100+', label: 'Projects Successfully Delivered' },
-  { value: '10+', label: 'Years Experience' },
-  { value: '23+', label: 'Happy Global Clients' },
+  { value: '100+', label: 'Launches shipped' },
+  { value: '10+', label: 'Years in the trenches' },
+  { value: '23+', label: 'Teams we still work with' },
 ];
 const aboutValues = [
   {
@@ -383,7 +404,12 @@ const projectDetails = [
 ].map((project, index) => ({
   ...project,
   slug: createProjectSlug(project.title),
-  image: project.title === 'SAM SPORTS UAE' ? assetImages[18] : assetImages[index % assetImages.length],
+  image:
+    project.title === 'AAA BUILDER LLC - CMS'
+      ? assetImages[11]
+      : project.title === 'SAM SPORTS UAE'
+        ? assetImages[18]
+        : projectPreviewImages[index % projectPreviewImages.length],
   idLabel: `Cap-${project.id}`,
   category: 'Website Templates',
   status: 'Active Artifact',
@@ -402,7 +428,7 @@ const blogPosts = [
     log: 'LOG-7',
     title: 'AI + SEO: The Future of Online Visibility',
     category: 'SEO Intelligence',
-    image: assetImages[17],
+    image: blogPreviewImages[0],
     excerpt: 'How AI-led search systems are reshaping visibility, content strategy, and technical optimization.',
     studioImage: '/Samarix%20Studio%20(1).jpg',
   },
@@ -410,7 +436,7 @@ const blogPosts = [
     log: 'LOG-8',
     title: 'Google Ads vs Meta Ads: Which Delivers Better ROI in 2026?',
     category: 'Paid Growth',
-    image: assetImages[11],
+    image: blogPreviewImages[1],
     excerpt: 'A practical comparison of intent-led search campaigns and social demand generation.',
     studioImage: '/Samarix%20Studio%20(2).jpg',
   },
@@ -418,7 +444,7 @@ const blogPosts = [
     log: 'LOG-9',
     title: 'Top Web Development Trends in 2026 Every Business Should Know',
     category: 'Engineering',
-    image: assetImages[9],
+    image: blogPreviewImages[2],
     excerpt: 'The interface, performance, and architecture trends shaping modern web experiences.',
     studioImage: '/Samarix%20Studio%20(3).jpg',
   },
@@ -466,22 +492,22 @@ const blogDetails = [
       {
         title: 'In-Depth Analysis',
         body:
-          'In 2026, businesses face a critical question when planning their digital marketing strategy: Should they invest more in Google Ads or Meta Ads (Facebook & Instagram Ads)? Both platforms dominate online advertising, but each offers unique benefits depending on your goals, budget, and target audience. At Samarix, we help businesses identify the right advertising mix to maximize ROI. Let’s dive deep into the differences.',
+          "In 2026, businesses face a critical question when planning their digital marketing strategy: Should they invest more in Google Ads or Meta Ads (Facebook & Instagram Ads)? Both platforms dominate online advertising, but each offers unique benefits depending on your goals, budget, and target audience. At Samarix, we help businesses identify the right advertising mix to maximize ROI. Let's dive deep into the differences.",
       },
       {
         title: 'Why Businesses Still Rely on Paid Ads in 2026',
         body:
-          'Rising competition: Organic reach is shrinking across all platforms.Faster results: Paid ads deliver instant visibility compared to SEO.Precise targeting: Businesses can reach only the most relevant audience.Scalable budgets: You can start small and scale as ROI grows.',
+          'Rising competition: Organic reach is shrinking across all platforms. Faster results: Paid ads deliver instant visibility compared to SEO. Precise targeting: Businesses can reach only the most relevant audience. Scalable budgets: You can start small and scale as ROI grows.',
       },
       {
         title: 'Google Ads in 2026: Search Intent Powerhouse',
         body:
-          'Google Ads remains the go-to platform for intent-driven marketing. Users search when they’re ready to take action — making Google Ads ideal for conversions.',
+          "Google Ads remains the go-to platform for intent-driven marketing. Users search when they're ready to take action, making Google Ads ideal for conversions.",
       },
       {
         title: 'Key Benefits of Google Ads',
         body:
-          'High purchase intent: People search with keywords like “buy gym equipment near me.”Variety of formats: Search ads, display ads, YouTube video ads, and shopping ads.Advanced AI optimization: Google’s AI tools now auto-adjust bids for maximum ROI.Global reach: Perfect for businesses that want to capture demand in multiple markets.\n\nBest For: Businesses selling products/services people actively search for — eCommerce, local services, SaaS, and B2B.',
+          'High purchase intent: People search with keywords like "buy gym equipment near me." Variety of formats: Search ads, display ads, YouTube video ads, and shopping ads. Advanced AI optimization: Google AI tools now auto-adjust bids for maximum ROI. Global reach: Perfect for businesses that want to capture demand in multiple markets.\n\nBest For: Businesses selling products/services people actively search for, including eCommerce, local services, SaaS, and B2B.',
       },
       {
         title: 'Meta Ads in 2026: Social Engagement & Brand Building',
@@ -491,27 +517,27 @@ const blogDetails = [
       {
         title: 'Key Benefits of Meta Ads',
         body:
-          'Visual storytelling: Creative ad formats like Reels, Stories, and Carousel Ads.Audience targeting: Interest-based, lookalike audiences, and retargeting.Lower cost per impression (CPM): Reach thousands with a smaller budget.Stronger brand loyalty: Great for building communities around your brand.\n\nBest For: Businesses that rely on visuals — fashion, beauty, food, lifestyle, and startups building awareness.',
+          'Visual storytelling: Creative ad formats like Reels, Stories, and Carousel Ads. Audience targeting: Interest-based, lookalike audiences, and retargeting. Lower cost per impression (CPM): Reach thousands with a smaller budget. Stronger brand loyalty: Great for building communities around your brand.\n\nBest For: Businesses that rely on visuals, including fashion, beauty, food, lifestyle, and startups building awareness.',
       },
       {
         title: 'ROI Comparison: Google Ads vs Meta Ads',
         body:
-          'Factor Google Ads ✅Meta Ads  Targeting Based on intent & keywords, Based on interests & behavior, Ad Cost: Higher CPC but higher conversionLower CPC but lower purchase intent, Best For: Direct sales & high-intent leadsAwareness, engagement, retargeting in 2026, Stronger for B2B & service-based industries, Stronger for B2C & creative industries.',
+          'Google Ads is stronger for high-intent search, B2B, local services, and direct lead generation. Meta Ads is stronger for visual storytelling, awareness, retargeting, and consumer lifestyle brands. The best ROI usually comes from matching the channel to the buyer intent and campaign goal.',
       },
       {
         title: 'How to Decide?',
         body:
-          'If your audience is actively searching → Google Ads gives better ROI.If your audience needs inspiration → Meta Ads creates demand.If you want balance → Use both for full-funnel coverage (awareness + intent).',
+          'If your audience is actively searching, Google Ads usually gives better ROI. If your audience needs inspiration, Meta Ads creates demand. If you want balance, use both for full-funnel coverage across awareness and intent.',
       },
       {
         title: 'How Samarix Helps You Maximize ROI',
         body:
-          'At Samarix, we specialize in Google Ads and Meta Ads management, helping businesses choose the right mix and optimize campaigns for maximum results.\n\n✅ Tailored campaign strategies\n\n✅ Advanced keyword & audience research\n\n✅ Conversion-focused ad creatives\n\n✅ Continuous tracking & reporting',
+          'At Samarix, we specialize in Google Ads and Meta Ads management, helping businesses choose the right mix and optimize campaigns for maximum results.\n\n- Tailored campaign strategies\n\n- Advanced keyword and audience research\n\n- Conversion-focused ad creatives\n\n- Continuous tracking and reporting',
       },
       {
         title: 'Final Thoughts',
         body:
-          'In 2026, there’s no single winner between Google Ads vs Meta Ads. The best ROI comes from aligning your platform choice with your business model. Whether you want immediate leads or long-term brand growth, Samarix can help you dominate your industry with smart ad strategies.\n\n👉 Ready to maximize your ROI? Explore Samarix Digital Marketing Services and start your winning campaign today!',
+          "In 2026, there's no single winner between Google Ads vs Meta Ads. The best ROI comes from aligning your platform choice with your business model. Whether you want immediate leads or long-term brand growth, Samarix can help you dominate your industry with smart ad strategies.\n\nReady to maximize your ROI? Explore Samarix Digital Marketing Services and start your winning campaign today!",
       },
     ],
   },
@@ -529,12 +555,12 @@ const blogDetails = [
       {
         title: 'In-Depth Analysis',
         body:
-          'In 2026, web development continues to evolve at lightning speed, shaping how businesses connect with their customers and how users experience the digital world. From AI-driven personalization to next-level cybersecurity, the trends this year are not just technological upgrades—they’re essential strategies for businesses that want to stay competitive online.',
+          "In 2026, web development continues to evolve at lightning speed, shaping how businesses connect with their customers and how users experience the digital world. From AI-driven personalization to next-level cybersecurity, the trends this year are not just technological upgrades; they're essential strategies for businesses that want to stay competitive online.",
       },
       {
         title: 'AI-Powered Web Development',
         body:
-          'Artificial Intelligence has moved beyond being a trend—it’s now the backbone of modern websites. Businesses are using AI for chatbots, customer support automation, personalized content delivery, and data-driven decision-making. Websites in 2026 are expected to adapt dynamically to user behavior, offering personalized recommendations and experiences that drive engagement and sales.',
+          "Artificial Intelligence has moved beyond being a trend; it's now the backbone of modern websites. Businesses are using AI for chatbots, customer support automation, personalized content delivery, and data-driven decision-making. Websites in 2026 are expected to adapt dynamically to user behavior, offering personalized recommendations and experiences that drive engagement and sales.",
       },
       {
         title: 'Progressive Web Apps (PWAs)',
@@ -549,7 +575,7 @@ const blogDetails = [
       {
         title: 'Cybersecurity and Data Protection',
         body:
-          'With rising cyber threats, cybersecurity is no longer optional—it’s a priority. Users demand safer browsing experiences, and businesses are expected to implement strong data protection strategies, SSL encryption, two-factor authentication, and compliance with global data privacy regulations. A secure website not only builds customer trust but also improves search engine rankings.',
+          "With rising cyber threats, cybersecurity is no longer optional; it's a priority. Users demand safer browsing experiences, and businesses are expected to implement strong data protection strategies, SSL encryption, two-factor authentication, and compliance with global data privacy regulations. A secure website not only builds customer trust but also improves search engine rankings.",
       },
       {
         title: 'Low-Code and No-Code Development',
@@ -559,18 +585,18 @@ const blogDetails = [
       {
         title: 'Motion UI and Advanced User Experiences',
         body:
-          'Modern users expect interactive, visually appealing websites that engage them instantly. Motion UI—animations, transitions, and dynamic elements—is making websites more interactive and memorable. Businesses using motion design in 2026 are creating digital experiences that stand out and leave a lasting impression on visitors.',
+          'Modern users expect interactive, visually appealing websites that engage them instantly. Motion UI, animations, transitions, and dynamic elements make websites more interactive and memorable. Businesses using motion design in 2026 are creating digital experiences that stand out and leave a lasting impression on visitors.',
       },
       {
         title: 'The Role of Web Development in Business Success',
         body:
-          'In a highly competitive digital marketplace, businesses can’t afford outdated websites. Staying ahead with the latest web development trends not only ensures a better user experience but also builds credibility, trust, and stronger customer relationships.\n\nAt Samarix, we specialize in creating innovative, secure, and future-ready websites that help businesses grow. Our web development services integrate the latest technologies to ensure your digital presence is modern, scalable, and results-driven.\n\n👉 Ready to upgrade your website for 2026? Explore our Web Development Services and take the first step toward digital success.',
+          "In a highly competitive digital marketplace, businesses can't afford outdated websites. Staying ahead with the latest web development trends not only ensures a better user experience but also builds credibility, trust, and stronger customer relationships.\n\nAt Samarix, we specialize in creating innovative, secure, and future-ready websites that help businesses grow. Our web development services integrate the latest technologies to ensure your digital presence is modern, scalable, and results-driven.\n\nReady to upgrade your website for 2026? Explore our Web Development Services and take the first step toward digital success.",
       },
     ],
   },
 ].map((post, index) => ({
   ...post,
-  image: [assetImages[17], assetImages[11], assetImages[9]][index] ?? post.image,
+  image: blogPreviewImages[index % blogPreviewImages.length] ?? post.image,
 }));
 
 function getInitialPage(): Page {
@@ -1110,12 +1136,18 @@ function Header({
   blog?: boolean;
 }) {
   const isCompact = compact || blog;
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const handleNav = (page: Page, path: string) => {
+    setMenuOpen(false);
+    navigateToPage(onNavigate, page, path);
+  };
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-[18px] max-sm:pt-3">
       <ScrollProgressBar />
       <nav
-        className={`navbar-glass mx-auto flex w-full items-center justify-between rounded-full py-0 ${
+        className={`navbar-glass relative mx-auto flex w-full items-center justify-between rounded-full py-0 ${
           isCompact
             ? `${blog ? 'h-[70px] max-w-[1140px] pl-[42px] pr-[18px]' : 'h-[60px] max-w-[900px] pl-[36px] pr-[12px]'} max-sm:h-[58px] max-sm:max-w-full max-sm:px-[18px]`
             : 'h-[62px] max-w-[920px] pl-[38px] pr-[12px] max-sm:h-[60px] max-sm:max-w-full max-sm:px-[18px]'
@@ -1134,7 +1166,7 @@ function Header({
               onClick={(event) => {
                 event.preventDefault();
                 const target = navTargets[item];
-                navigateToPage(onNavigate, target.page, target.path);
+                handleNav(target.page, target.path);
               }}
               className="nav-link-glow transition-colors duration-200 hover:text-samarix"
             >
@@ -1146,9 +1178,9 @@ function Header({
           href="#contact"
           onClick={(event) => {
             event.preventDefault();
-            navigateToPage(onNavigate, 'contact', pagePaths.contact);
+            handleNav('contact', pagePaths.contact);
           }}
-          className={`lets-talk-btn flex shrink-0 items-center rounded-full bg-samarix font-extrabold text-white shadow-[inset_0_-1px_0_rgba(0,0,0,0.16)] transition duration-200 hover:scale-105 hover:bg-[#ff863e] active:scale-95 ${
+          className={`lets-talk-btn hidden shrink-0 items-center rounded-full bg-samarix font-extrabold text-white shadow-[inset_0_-1px_0_rgba(0,0,0,0.16)] transition duration-200 hover:scale-105 hover:bg-[#ff863e] active:scale-95 sm:flex ${
             isCompact
               ? `${blog ? 'h-[48px] gap-[8px] px-[30px] text-[14px]' : 'h-[44px] gap-[8px] px-[26px] text-[13px]'} max-sm:h-[42px] max-sm:px-5 max-sm:text-[14px]`
               : 'h-[46px] gap-[8px] px-[28px] text-[13px] max-sm:h-[42px] max-sm:px-5 max-sm:text-[14px]'
@@ -1157,6 +1189,52 @@ function Header({
           Let's Talk
           <ArrowIcon />
         </a>
+        <button
+          type="button"
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen((open) => !open)}
+          className="mobile-menu-toggle grid h-11 w-11 shrink-0 place-items-center rounded-none border-0 bg-transparent text-white transition hover:text-samarix lg:hidden"
+        >
+          <span className="relative block h-[14px] w-[18px]" aria-hidden="true">
+            <span className={`absolute left-0 h-[2px] w-full rounded-full bg-current transition ${menuOpen ? 'top-[6px] rotate-45' : 'top-0'}`} />
+            <span className={`absolute left-0 top-[6px] h-[2px] w-full rounded-full bg-current transition ${menuOpen ? 'opacity-0' : 'opacity-100'}`} />
+            <span className={`absolute left-0 h-[2px] w-full rounded-full bg-current transition ${menuOpen ? 'top-[6px] -rotate-45' : 'top-[12px]'}`} />
+          </span>
+        </button>
+        <div
+          className={`mobile-nav-panel absolute left-0 right-0 top-[calc(100%+10px)] overflow-hidden rounded-[10px] border border-white/10 bg-[#050505] shadow-[0_24px_70px_rgba(0,0,0,0.72)] transition-all duration-300 lg:hidden ${
+            menuOpen ? 'pointer-events-auto translate-y-0 opacity-100' : 'pointer-events-none -translate-y-3 opacity-0'
+          }`}
+        >
+          <div className="grid gap-1 bg-[#050505] p-4">
+            {navItems.map((item) => (
+              <a
+                key={item}
+                href={navTargets[item].path}
+                onClick={(event) => {
+                  event.preventDefault();
+                  const target = navTargets[item];
+                  handleNav(target.page, target.path);
+                }}
+                className="rounded-none bg-transparent px-4 py-3 text-[14px] font-bold text-white/86 transition hover:bg-[#111] hover:text-samarix"
+              >
+                {item}
+              </a>
+            ))}
+            <a
+              href={pagePaths.contact}
+              onClick={(event) => {
+                event.preventDefault();
+                handleNav('contact', pagePaths.contact);
+              }}
+              className="mt-2 flex items-center justify-center gap-2 rounded-[14px] bg-samarix px-4 py-3 text-[14px] font-extrabold text-white"
+            >
+              Let's Talk
+              <ArrowIcon />
+            </a>
+          </div>
+        </div>
       </nav>
     </header>
   );
@@ -1211,21 +1289,21 @@ function AnimatedBrandStat({ value, label, index, total }: { value: string; labe
   const statNumberStyle = {
     color: '#ff7a1f',
     WebkitTextFillColor: '#ff7a1f',
-    fontFamily: 'Roboto, "Open Sans", Inter, ui-sans-serif, system-ui, sans-serif',
-    fontSize: 'clamp(42px, 3.4vw, 54px)',
-    fontWeight: 600,
-    letterSpacing: '-0.025em',
-    lineHeight: 0.98,
-    textShadow: '0 0 1px rgba(255,122,31,0.12), 0 0 2px rgba(255,122,31,0.06)',
+    fontFamily: 'Inter, "Open Sans", ui-sans-serif, system-ui, sans-serif',
+    fontSize: 'clamp(44px, 4.2vw, 62px)',
+    fontWeight: 900,
+    letterSpacing: '-0.045em',
+    lineHeight: 1,
+    textShadow: '0 0 16px rgba(255,122,31,0.22)',
   } satisfies CSSProperties;
   const statLabelStyle = {
-    color: '#fff',
-    WebkitTextFillColor: '#fff',
-    fontFamily: '"Open Sans", Inter, ui-sans-serif, system-ui, sans-serif',
-    fontSize: 'clamp(13px, 0.92vw, 15px)',
-    fontWeight: 500,
-    letterSpacing: '-0.01em',
-    lineHeight: 1.05,
+    color: 'rgba(255,255,255,0.46)',
+    WebkitTextFillColor: 'rgba(255,255,255,0.46)',
+    fontFamily: 'Inter, "Open Sans", ui-sans-serif, system-ui, sans-serif',
+    fontSize: 'clamp(12px, 0.95vw, 14px)',
+    fontWeight: 700,
+    letterSpacing: '0',
+    lineHeight: 1.2,
     whiteSpace: 'nowrap',
   } satisfies CSSProperties;
 
@@ -1296,8 +1374,31 @@ function AnimatedBrandStat({ value, label, index, total }: { value: string; labe
       aria-label={`${value} ${label}`}
     >
       <span className="home-stat-number mb-1 text-[2.5rem] font-semibold leading-none tracking-tight text-samarix lg:text-[3rem]" style={statNumberStyle}>
-        {displayValue}
-        {suffix}
+        <span className={`home-stat-digits${index === total - 1 ? ' home-stat-digits-spaced' : ''}`}>
+          {String(displayValue)
+            .split('')
+            .map((digit, digitIndex) => (
+              <span className="home-stat-digit" key={`${digit}-${digitIndex}`}>
+                {digit}
+              </span>
+            ))}
+        </span>
+        {suffix ? (
+          <span
+            className="home-stat-suffix"
+            style={{
+              display: 'inline-block',
+              fontSize: '1em',
+              fontWeight: 900,
+              lineHeight: 1,
+              marginLeft: 2,
+              transform: 'none',
+              transformOrigin: 'left center',
+            }}
+          >
+            {suffix}
+          </span>
+        ) : null}
       </span>
       <span className="home-stat-label mt-1 text-[13px] leading-[1.4] text-white/50" style={statLabelStyle}>
         {label}
@@ -1353,15 +1454,24 @@ function AboutSection() {
           </div>
         </div>
 
-        <div className="brand-stats home-stats-row mx-auto flex w-full flex-col overflow-hidden md:flex-row">
-          {stats.map((stat, index) => (
-            <AnimatedBrandStat key={stat.label} value={stat.value} label={stat.label} index={index} total={stats.length} />
-          ))}
-        </div>
+        <HomeStatsShowcaseSection />
       </div>
     </section>
   );
 }
+
+function HomeStatsShowcaseSection() {
+  return (
+    <div className="home-stats-wrap relative w-full">
+      <div className="brand-stats home-stats-row flex w-full flex-col overflow-hidden md:flex-row">
+        {stats.map((stat, index) => (
+          <AnimatedBrandStat key={stat.label} value={stat.value} label={stat.label} index={index} total={stats.length} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 
 function ProjectRail() {
   const cards = [...projectCards, ...projectCards];
@@ -1485,10 +1595,10 @@ function FeaturedProjects() {
               </div>
               <div className="pointer-events-auto ml-auto flex gap-5">
                 <button type="button" onClick={goPrev} aria-label="Previous project" className="project-nav-btn">
-                  <span>←</span>
+                  <span>{'<'}</span>
                 </button>
                 <button type="button" onClick={goNext} aria-label="Next project" className="project-nav-btn">
-                  <span>→</span>
+                  <span>{'>'}</span>
                 </button>
               </div>
             </div>
@@ -1544,12 +1654,19 @@ function FeaturedProjectImage({ src, title, fallbackIndex }: { src: string; titl
 }
 
 function ProjectImage({ src, alt, fallbackIndex, className = '' }: { src: string; alt: string; fallbackIndex: number; className?: string }) {
-  const fallbackSrc = assetImages[fallbackIndex % assetImages.length];
-  const [displaySrc, setDisplaySrc] = useState(src || fallbackSrc);
+  const fallbackSrcs = [
+    projectPreviewImages[fallbackIndex % projectPreviewImages.length],
+    blogPreviewImages[fallbackIndex % blogPreviewImages.length],
+    assetImages[fallbackIndex % assetImages.length],
+    assetImages[9],
+  ].filter(Boolean);
+  const [displaySrc, setDisplaySrc] = useState(src || fallbackSrcs[0]);
+  const [fallbackAttempt, setFallbackAttempt] = useState(0);
 
   useEffect(() => {
-    setDisplaySrc(src || fallbackSrc);
-  }, [fallbackSrc, src]);
+    setFallbackAttempt(0);
+    setDisplaySrc(src || fallbackSrcs[0]);
+  }, [fallbackIndex, src]);
 
   return (
     <img
@@ -1558,7 +1675,11 @@ function ProjectImage({ src, alt, fallbackIndex, className = '' }: { src: string
       loading="eager"
       decoding="async"
       fetchPriority="high"
-      onError={() => setDisplaySrc(fallbackSrc)}
+      onError={() => {
+        const nextAttempt = fallbackAttempt + 1;
+        setFallbackAttempt(nextAttempt);
+        setDisplaySrc(fallbackSrcs[nextAttempt % fallbackSrcs.length]);
+      }}
       className={className}
     />
   );
@@ -2632,10 +2753,10 @@ function AboutRadarVisual() {
           </g>
 
           <g className="about-radar-center-target transition-transform duration-1000 group-hover:scale-110">
-            <circle r="40" fill="rgba(10,10,10,0.9)" stroke="rgba(255,255,255,0.2)" strokeWidth="1" />
-            <path d="M -20 -20 L 20 20 M 20 -20 L -20 20" stroke="#fff" strokeWidth="2" strokeLinecap="round" />
-            <circle r="12" fill="#F37022" filter="url(#hyperGlowInnoClone)" />
-            <path className="about-radar-axis-pulse" d="M -35 0 L -45 0 M 35 0 L 45 0 M 0 -35 L 0 -45 M 0 35 L 0 45" stroke="#fff" strokeWidth="1.5" />
+            <circle r="44" fill="rgba(10,10,10,0.86)" stroke="rgba(255,255,255,0.18)" strokeWidth="1" />
+            <circle r="27" fill="none" stroke="rgba(255,255,255,0.12)" strokeWidth="1" />
+            <circle r="13" fill="#F37022" filter="url(#hyperGlowInnoClone)" />
+            <path className="about-radar-axis-pulse" d="M -36 0 L -48 0 M 36 0 L 48 0 M 0 -36 L 0 -48 M 0 36 L 0 48" stroke="#fff" strokeWidth="1.25" strokeLinecap="round" opacity="0.55" />
           </g>
         </g>
       </svg>
@@ -2713,75 +2834,50 @@ function AboutScaleVisual() {
 function AboutCopilotVisual() {
   return (
     <div
-      className="about-copilot-live-visual"
+      className="about-copilot-reference-visual"
       style={{
         position: 'absolute',
         pointerEvents: 'none',
         top: '50%',
-        right: 8,
+        right: 42,
         bottom: 'auto',
-        width: 242,
-        height: 116,
-        opacity: 0.86,
+        width: 260,
+        height: 86,
+        opacity: 0.95,
         transform: 'translateY(-50%)',
         zIndex: 8,
         overflow: 'visible',
         transition: 'opacity 700ms ease',
       }}
     >
-      <svg viewBox="0 0 300 150" fill="none" aria-hidden="true" className="h-full w-full overflow-visible">
+      <svg viewBox="0 0 260 86" fill="none" aria-hidden="true" className="h-full w-full overflow-visible">
         <defs>
-          <filter id="servGlowClone" x="-40%" y="-40%" width="180%" height="180%">
-            <feGaussianBlur stdDeviation="5" result="blur" />
-            <feComposite in="SourceGraphic" in2="blur" operator="over" />
-          </filter>
-          <linearGradient id="servPanelClone" x1="20" y1="22" x2="278" y2="132">
-            <stop stopColor="rgba(255,255,255,0.12)" />
-            <stop offset="1" stopColor="rgba(255,255,255,0.025)" />
+          <linearGradient id="copilotReferencePanel" x1="0" y1="42" x2="260" y2="42" gradientUnits="userSpaceOnUse">
+            <stop stopColor="rgba(255,255,255,0.09)" />
+            <stop offset="1" stopColor="rgba(255,255,255,0.018)" />
           </linearGradient>
-          <radialGradient id="servWarmClone" cx="50%" cy="50%" r="60%">
-            <stop stopColor="#F37022" stopOpacity=".26" />
-            <stop offset="1" stopColor="#F37022" stopOpacity="0" />
+          <radialGradient id="copilotReferenceWarm" cx="50%" cy="50%" r="50%">
+            <stop stopColor="#f37022" stopOpacity=".025" />
+            <stop offset=".72" stopColor="#f37022" stopOpacity=".006" />
+            <stop offset="1" stopColor="#f37022" stopOpacity="0" />
           </radialGradient>
         </defs>
-        <g>
-          <ellipse cx="154" cy="79" rx="116" ry="54" fill="url(#servWarmClone)" />
-          <path d="M 42 74 C 95 26 205 26 258 74" fill="none" stroke="rgba(255,255,255,0.18)" strokeWidth="2.2" />
-          <path d="M 42 74 C 95 122 205 122 258 74" fill="none" stroke="rgba(255,255,255,0.13)" strokeWidth="2.2" />
-          <path d="M 52 74 H 248" fill="none" stroke="rgba(255,255,255,0.14)" strokeWidth="2.2" strokeLinecap="round" />
-          {[0, 2, 4].map((delay) => (
-            <path
-              key={delay}
-              className="about-copilot-flow"
-              d="M 52 74 H 248"
-              fill="none"
-              stroke="#F37022"
-              strokeWidth="4"
-              strokeDasharray="8 22"
-              strokeLinecap="round"
-              filter="url(#servGlowClone)"
-              style={{ animationDelay: `${delay}s` }}
-            />
-          ))}
-
-          <g transform="translate(8 49)">
-            <rect width="82" height="50" rx="8" fill="url(#servPanelClone)" stroke="rgba(255,255,255,0.28)" />
-            <circle className="about-copilot-pulse" cx="22" cy="20" r="6" fill="#F37022" filter="url(#servGlowClone)" />
-            <path d="M36 18h28M36 28h19" stroke="rgba(255,255,255,0.58)" strokeWidth="3" strokeLinecap="round" />
+        <g className="about-copilot-reference-diagram" opacity=".96">
+          <ellipse className="about-copilot-warm-field" cx="133" cy="43" rx="78" ry="26" fill="url(#copilotReferenceWarm)" />
+          <path className="about-copilot-loop about-copilot-loop-top" d="M60 43C92 20 170 20 200 43" stroke="rgba(255,255,255,0.26)" strokeWidth="1.7" strokeLinecap="round" />
+          <path className="about-copilot-loop about-copilot-loop-bottom" d="M60 43C92 66 170 66 200 43" stroke="rgba(255,255,255,0.2)" strokeWidth="1.7" strokeLinecap="round" />
+          <path className="about-copilot-center-line" d="M66 43H194" stroke="rgba(255,255,255,0.025)" strokeWidth="1" strokeLinecap="round" />
+          <g className="about-copilot-left-node" transform="translate(24 31)">
+            <rect width="36" height="24" rx="2.8" fill="rgba(12,12,12,0.9)" stroke="rgba(255,255,255,0.2)" />
+            <circle cx="9" cy="12" r="3.1" fill="#f37022" fillOpacity=".9" />
+            <path d="M16.5 9.5h12M16.5 15.5h8" stroke="rgba(255,255,255,0.32)" strokeWidth="1.7" strokeLinecap="round" />
           </g>
 
-          <g transform="translate(110 42)">
-            <rect width="76" height="64" rx="10" fill="rgba(12,12,12,0.72)" stroke="rgba(243,112,34,0.55)" />
-            <rect x="15" y="16" width="46" height="7" rx="3.5" fill="rgba(255,255,255,0.34)" />
-            <rect x="15" y="31" width="34" height="7" rx="3.5" fill="rgba(255,255,255,0.2)" />
-            <circle cx="58" cy="45" r="7" fill="#F37022" filter="url(#servGlowClone)" />
-          </g>
-
-          <g transform="translate(214 49)">
-            <rect width="82" height="50" rx="8" fill="url(#servPanelClone)" stroke="rgba(255,255,255,0.28)" />
-            <rect x="16" y="15" width="50" height="22" rx="5" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.13)" />
-            <rect className="about-copilot-pulse" x="22" y="21" width="12" height="12" rx="2" fill="#fff" />
-            <path d="M40 21h18M40 30h12" stroke="rgba(255,255,255,0.5)" strokeWidth="2.4" strokeLinecap="round" />
+          <g className="about-copilot-right-node" transform="translate(200 31)">
+            <rect width="36" height="24" rx="2.8" fill="rgba(12,12,12,0.9)" stroke="rgba(255,255,255,0.2)" />
+            <rect x="8.5" y="7" width="19" height="10" rx="1.6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)" />
+            <rect x="11.5" y="10" width="6" height="5" rx="0.8" fill="rgba(255,255,255,0.46)" />
+            <path d="M20 10.5h5.5M20 14.2h4" stroke="rgba(255,255,255,0.26)" strokeWidth="1.25" strokeLinecap="round" />
           </g>
         </g>
       </svg>
@@ -2874,8 +2970,16 @@ function AnimatedStat({ value, label, index }: { value: string; label: string; i
           fontFamily: 'Inter, Roboto, Arial, sans-serif',
         }}
       >
-        {displayValue}
-        {suffix}
+        <span className={`about-stat-digits${index === 2 ? ' about-stat-digits-spaced' : ''}`}>
+          {String(displayValue)
+            .split('')
+            .map((digit, digitIndex) => (
+              <span className="about-stat-digit" key={`${digit}-${digitIndex}`}>
+                {digit}
+              </span>
+            ))}
+        </span>
+        {suffix ? <span className="about-stat-suffix">{suffix}</span> : null}
       </span>
       <span
         className="about-stat-label inline-flex flex-col text-[13px] leading-[1.4] text-white/70"
@@ -2955,6 +3059,7 @@ export {
   PageTransitionOverlay,
   ImagePlaceholder,
   AnimatedBrandStat,
+  HomeStatsShowcaseSection,
   AboutSection,
   ProjectRail,
   FeaturedProjects,

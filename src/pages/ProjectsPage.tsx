@@ -56,10 +56,14 @@ export default function ProjectsPage({ onNavigate }: { onNavigate: (page: Page) 
 
           <div className="grid grid-cols-1 gap-x-[30px] gap-y-[30px] md:grid-cols-3">
             {archiveProjects.map((project) => (
-              <article
+              <a
+                href={getProjectPath(project)}
                 key={project.id}
                 className="archive-card group relative cursor-pointer overflow-hidden rounded-[27px]"
-                onClick={() => {
+                aria-label={`Open ${project.title} project`}
+                title={project.title}
+                onClick={(event) => {
+                  event.preventDefault();
                   window.history.pushState(null, '', getProjectPath(project));
                   onNavigate('projectDetail');
                   window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -92,7 +96,7 @@ export default function ProjectsPage({ onNavigate }: { onNavigate: (page: Page) 
                     </span>
                   </div>
                 </div>
-              </article>
+              </a>
             ))}
           </div>
         </div>

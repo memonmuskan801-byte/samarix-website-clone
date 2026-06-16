@@ -7,4 +7,11 @@ about-diagram-confirm*.png
 .env
 .env.*
 *.log
+about-*.png
+stats-*.png
+transition-*.png
+*-check*.png
+*-confirm*.png
+*-crop*.png
+*-frame*.png
 .DS_Store

@@ -5,6 +5,7 @@ import {
   ClockMetaIcon,
   ContactFooter,
   Header,
+  ProjectImage,
   ShareNodeIcon,
   blogDetails,
   type Page,
@@ -50,6 +51,20 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
   const post = getActivePost();
   const postIndex = blogDetails.findIndex((item) => item.id === post.id);
   const nextPost = blogDetails[(postIndex + 1) % blogDetails.length];
+  const handleShare = async () => {
+    try {
+      const shareData = { title: post.title, url: window.location.href };
+
+      if (navigator.share) {
+        await navigator.share(shareData);
+        return;
+      }
+
+      await navigator.clipboard?.writeText(window.location.href);
+    } catch {
+      // Share cancellation or clipboard denial should not break the page.
+    }
+  };
   const blogDetailRuntimeCss =
     post.id >= 7 && post.id <= 9
       ? `
@@ -178,7 +193,7 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
             </div>
             <div className="blog-detail-hero-visual">
               <div className="blog-detail-hero-visual-inner">
-                <img src={post.image} alt={post.title} />
+                <ProjectImage src={post.image} alt={post.title} fallbackIndex={postIndex} className="blog-detail-hero-img" />
                 <span>{post.idLabel}</span>
               </div>
             </div>
@@ -200,8 +215,11 @@ export default function BlogDetailPage({ onNavigate }: { onNavigate: (page: Page
                 <div className="blog-detail-side-value">{post.readTime}</div>
               </div>
               <button
+                type="button"
                 className="blog-detail-share-btn"
-                onClick={() => navigator.share?.({ title: post.title, url: window.location.href })}
+                onClick={() => {
+                  void handleShare();
+                }}
               >
                 <ShareNodeIcon />
                 Download Log
