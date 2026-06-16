@@ -1,6 +1,14 @@
 # Samarix Website Clone
 
-A polished React and Vite front-end for a Samarix-style agency website. The project includes responsive pages for services, projects, blogs, and company information, with custom styling and production-ready build scripts.
+A polished, responsive agency website built with React, TypeScript, Vite, and Tailwind CSS. The site presents Samarix as a modern digital studio with dedicated pages for services, projects, blogs, company information, legal content, and contact workflows.
+
+## Highlights
+
+- Responsive multi-page experience for desktop and mobile screens.
+- Project archive and detail pages with visual previews and case-study navigation.
+- Blog listing and article layouts with custom editorial styling.
+- Shared navigation, footer, contact, and media components for consistent branding.
+- Production-ready Vite build pipeline with TypeScript checks.
 
 ## Tech Stack
 
@@ -8,6 +16,7 @@ A polished React and Vite front-end for a Samarix-style agency website. The proj
 - TypeScript
 - Vite
 - Tailwind CSS
+- Custom CSS visual system
 
 ## Getting Started
 
@@ -37,8 +46,8 @@ npm run preview
 
 ## Project Structure
 
-- `src/pages` - page-level React components
-- `src/shared` - shared content and UI data
-- `src/styles.css` - main visual system and responsive styling
-- `src/final-overrides.css` - final cascade refinements loaded after the main stylesheet
-
+- `src/pages` - page-level React views.
+- `src/shared` - shared content, icons, images, and reusable UI sections.
+- `src/styles.css` - primary visual system and responsive styling.
+- `src/final-overrides.css` - final cascade refinements loaded after the main stylesheet.
+- `public/assets` - static brand and project media.
