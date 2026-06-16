@@ -34,7 +34,7 @@ export default function ProjectsPage({ onNavigate }: { onNavigate: (page: Page) 
                 Archive
               </span>
             </h1>
-            <p className="projects-copy max-w-2xl text-lg text-white/40 lg:text-xl">
+            <p className="projects-copy max-w-2xl">
               Browse our complete repository of high-performance systems, from deep-tech integrations to premium digital flagships.
             </p>
           </div>
@@ -45,10 +45,10 @@ export default function ProjectsPage({ onNavigate }: { onNavigate: (page: Page) 
         <div className="projects-archive-container relative z-10 mx-auto w-full">
           <div className="mb-[30px] flex flex-col justify-between gap-12 lg:flex-row lg:items-end">
             <div>
-              <h2 className="projects-section-title mb-5 text-[44px] italic leading-none text-white lg:text-[52px]">
+              <h2 className="projects-section-title mb-5 text-white">
                 Archive <span className="projects-title-accent text-samarix">Vault</span>
               </h2>
-              <p className="projects-copy max-w-[640px] text-[18px] leading-relaxed text-white/40">
+              <p className="projects-copy max-w-[640px]">
                 Browse the complete repository of secondary systems and historical logs.
               </p>
             </div>
@@ -86,7 +86,7 @@ export default function ProjectsPage({ onNavigate }: { onNavigate: (page: Page) 
                   <span className="archive-card-kicker mb-[17px] block">
                     Website Templates
                   </span>
-                  <h3 className="projects-card-title min-h-[28px] text-[23px] font-extrabold leading-[1.12] text-white transition-colors group-hover:text-samarix">
+                  <h3 className="projects-card-title min-h-[28px] text-white transition-colors group-hover:text-samarix">
                     {project.title}
                   </h3>
                   <div className="archive-access-row mt-[26px] flex items-center justify-between border-t border-white/[0.08] pt-[25px]">

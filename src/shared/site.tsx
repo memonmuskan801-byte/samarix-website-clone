@@ -1693,12 +1693,6 @@ function FeaturedProjectsGrid({ onNavigate }: { onNavigate: (page: Page) => void
   const [[active, direction], setActive] = useState<[number, number]>([0, 1]);
   const activeIndex = featuredItems[active] ? active : 0;
   const project = featuredItems[activeIndex];
-  const projectTitleSize =
-    project.title.length > 20
-      ? 'clamp(28px, 2.9vw, 40px)'
-      : project.title.length > 16
-        ? 'clamp(31px, 3.25vw, 46px)'
-        : 'clamp(36px, 4vw, 58px)';
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -1735,29 +1729,26 @@ function FeaturedProjectsGrid({ onNavigate }: { onNavigate: (page: Page) => void
               }}
             >
               <div className="featured-project-copy-column order-2 flex flex-col justify-center pt-[5px] md:order-1">
-                <div className="featured-build-kicker mb-[17px] text-[7px] font-extrabold uppercase tracking-[0.24em] text-samarix">
+                <div className="featured-build-kicker mb-[17px] uppercase text-samarix">
                   {String(activeIndex + 1).padStart(2, '0')} / Featured Build
                 </div>
-                <h3
-                  className="featured-project-name mb-[18px] text-[39px] font-extrabold leading-[0.98] tracking-[-0.04em] text-white"
-                  style={{ fontSize: projectTitleSize } as CSSProperties}
-                >
+                <h3 className="featured-project-name mb-[18px] text-white">
                   {project.title}
                 </h3>
                 <div className="featured-project-tags mb-[23px] flex flex-wrap gap-[7px]">
-                  <span className="rounded-[2px] bg-white/[0.08] px-[8px] py-[4px] text-[6px] font-extrabold uppercase tracking-normal text-white/55">
+                  <span className="rounded-[2px] bg-white/[0.08] px-[8px] py-[4px] uppercase tracking-normal">
                     Web App
                   </span>
-                  <span className="rounded-[2px] bg-white/[0.08] px-[8px] py-[4px] text-[6px] font-extrabold uppercase tracking-normal text-white/55">
+                  <span className="rounded-[2px] bg-white/[0.08] px-[8px] py-[4px] uppercase tracking-normal">
                     System
                   </span>
                 </div>
-                <p className="featured-project-copy mb-[32px] max-w-[255px] text-[12px] font-medium leading-[1.65] text-white/58">
+                <p className="featured-project-copy mb-[32px] max-w-[255px]">
                   {project.detailDescription}
                 </p>
                 <button
                   type="button"
-                  className="group/link flex w-fit items-center gap-[9px] text-[9px] font-extrabold uppercase tracking-normal text-white"
+                  className="group/link flex w-fit items-center gap-[9px] uppercase tracking-normal text-white"
                   onClick={() => {
                     window.history.pushState(null, '', getProjectPath(project));
                     onNavigate('projectDetail');
